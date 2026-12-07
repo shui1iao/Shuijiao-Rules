@@ -20,7 +20,7 @@
 | `Telegram` | `49` | `Surge/Telegram.list` | `Mihomo/Telegram.yaml` |
 | `GitHub` | `62` | `Surge/GitHub.list` | `Mihomo/GitHub.yaml` |
 | `AWS` | `245` | `Surge/AWS.list` | `Mihomo/AWS.yaml` |
-| `AI` | `445` | `Surge/AI.list` | `Mihomo/AI.yaml` |
+| `AI` | `446` | `Surge/AI.list` | `Mihomo/AI.yaml` |
 | `Speedtest` | `1428` | `Surge/Speedtest.list` | `Mihomo/Speedtest.yaml` |
 | `Crypto` | `369` | `Surge/Crypto.list` | `Mihomo/Crypto.yaml` |
 | `Google` | `955` | `Surge/Google.list` | `Mihomo/Google.yaml` |

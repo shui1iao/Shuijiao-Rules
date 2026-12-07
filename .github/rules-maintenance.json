@@ -11,7 +11,7 @@
   "ads_only_source": "TG-Twilight/AWAvenue-Ads-Rule",
   "lineage_note": "MetaCubeX and ACL may derive individual rules from other listed sources; shared ancestry is not independent proof. A reference does not imply automatic union.",
   "policy": {
-    "AI": "Include Gemini/Bard/AI Studio/Gemini API/Code Assist and dedicated Workspace Gemini endpoints per user decision 2026-11-03, superseding the previous exclusion. Keep oaistatsig.com and other existing AI products. Do not add shared apis.google.com, blanket Google suffixes or broad Gemini keywords; unrelated homonyms keep their existing categories. Per user request 2026-12-07, AI also carries DOMAIN,stun.cloudflare.com and DOMAIN-SUFFIX,hcaptcha.com so WebRTC STUN and hCaptcha used around Claude share the AI exit; keep them even if upstream AI sources omit them.",
+    "AI": "Include Gemini/Bard/AI Studio/Gemini API/Code Assist and dedicated Workspace Gemini endpoints per user decision 2026-11-03, superseding the previous exclusion. Keep oaistatsig.com and other existing AI products. Do not add shared apis.google.com, blanket Google suffixes or broad Gemini keywords; unrelated homonyms keep their existing categories. Per user request 2026-12-07, AI also carries DOMAIN,stun.cloudflare.com, DOMAIN-SUFFIX,hcaptcha.com and the aiip.si Claude exit checker (DOMAIN-SUFFIX,aiip.si) so WebRTC STUN and hCaptcha used around Claude share the AI exit; keep them even if upstream AI sources omit them.",
     "AWS": "AWS and Amazon ecosystem domains/services, including shopping and Prime Video. No consumer-product exclusion. Retain original domain category scope; do not automatically import cloud-tenant CIDR catalogs.",
     "AppleCN": "No iCloud; keep existing minimal China Apple direct scope.",
     "Ads": "Exact sole-source AWAvenue RULE-SET content, including upstream removals.",
@@ -3194,7 +3194,7 @@
         "ff7a4d400aca1340"
       ],
       "selection": "Dedicated AI products including Gemini/Bard, AI Studio, Gemini API, Code Assist and Workspace Gemini endpoints, plus existing Freebuff/Codebuff, Flow and NotebookLM. Preserve baseline manual entries and suppress only new redundant rules. See gemini_update for the targeted 2026-11-03 policy change; the checked_date and weekly delta below still refer to the last full weekly review.",
-      "rule_count": 445,
+      "rule_count": 446,
       "gemini_update": {
         "date": "2026-11-03",
         "scope": "Gemini-only addition requested by the user; not a full weekly source refresh. Supersedes historical Gemini exclusions elsewhere in this manifest.",
@@ -3256,7 +3256,8 @@
         "before": 443,
         "added": [
           "DOMAIN,stun.cloudflare.com",
-          "DOMAIN-SUFFIX,hcaptcha.com"
+          "DOMAIN-SUFFIX,hcaptcha.com",
+          "DOMAIN-SUFFIX,aiip.si"
         ],
         "removed": [],
         "published": true,

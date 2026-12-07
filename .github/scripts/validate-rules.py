@@ -72,7 +72,7 @@ def validate(baseline=None):
   assert all(counts[n]==report[n]['count'] for n in names),(doc,'counts')
  assert 'DOMAIN-SUFFIX,oaistatsig.com' in allrules['AI'],'missing OpenAI Statsig domain'
  # User request 2026-12-07: keep checks used by Claude exit tests on the AI exit.
- for rule in ['DOMAIN,stun.cloudflare.com','DOMAIN-SUFFIX,hcaptcha.com']:
+ for rule in ['DOMAIN,stun.cloudflare.com','DOMAIN-SUFFIX,hcaptcha.com','DOMAIN-SUFFIX,aiip.si']:
   assert rule in allrules['AI'],('AI Claude-related manual rule',rule)
  # IP rules must never trigger local DNS resolution of unmatched domains (DNS leak).
  for name,rules in allrules.items():

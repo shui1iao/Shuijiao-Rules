@@ -72,6 +72,7 @@ payload:
   - DOMAIN-SUFFIX,aicode.googleapis.com
   - DOMAIN-SUFFIX,aida.googleapis.com
   - DOMAIN-SUFFIX,aiesa.ru
+  - DOMAIN-SUFFIX,aiip.si
   - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
   - DOMAIN-SUFFIX,aispeech.com
   - DOMAIN-SUFFIX,aistudio.google.com
