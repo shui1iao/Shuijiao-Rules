@@ -71,6 +71,13 @@ def validate(baseline=None):
   text=(ROOT/doc).read_text();counts=dict((n,int(c)) for n,c in re.findall(r'\| `([^`]+)` \| `(\d+)` \|',text));assert set(counts)==names,(doc,'inventory')
   assert all(counts[n]==report[n]['count'] for n in names),(doc,'counts')
  assert 'DOMAIN-SUFFIX,oaistatsig.com' in allrules['AI'],'missing OpenAI Statsig domain'
+ # User request 2026-12-07: keep checks used by Claude exit tests on the AI exit.
+ for rule in ['DOMAIN,stun.cloudflare.com','DOMAIN-SUFFIX,hcaptcha.com']:
+  assert rule in allrules['AI'],('AI Claude-related manual rule',rule)
+ # IP rules must never trigger local DNS resolution of unmatched domains (DNS leak).
+ for name,rules in allrules.items():
+  for rule in rules:
+   if rule.split(',')[0] in {'IP-CIDR','IP-CIDR6','IP-ASN'}:assert rule.endswith(',no-resolve'),('IP rule without no-resolve',name,rule)
  for domain in GEMINI_DOMAINS:
   assert matches(allrules['AI'],domain),('AI Gemini coverage',domain)
  for domain in ['www.google.com','mail.google.com','apis.google.com','gemini.com','gemini.yahoo.com']:

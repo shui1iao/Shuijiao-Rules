@@ -11,16 +11,16 @@
 - 内容一致：同名的 Surge 与 Mihomo 文件使用同一份规则内容，只是文件格式不同
 - CDN 规则：已经合并进 `Proxy`，不单独提供 `CDN` 文件
 - MTProto DC 配置：使用 Surge 官方生成器每日自动更新 `Surge/mtproto-dc-config.json`
-- 更新时间：`2026-11-29`
+- 更新时间：`2026-12-07`
 
 ## 规则列表
 
 | 规则 | 条数 | Surge | Mihomo |
 |---|---:|---|---|
-| `Telegram` | `54` | `Surge/Telegram.list` | `Mihomo/Telegram.yaml` |
+| `Telegram` | `49` | `Surge/Telegram.list` | `Mihomo/Telegram.yaml` |
 | `GitHub` | `62` | `Surge/GitHub.list` | `Mihomo/GitHub.yaml` |
 | `AWS` | `245` | `Surge/AWS.list` | `Mihomo/AWS.yaml` |
-| `AI` | `443` | `Surge/AI.list` | `Mihomo/AI.yaml` |
+| `AI` | `445` | `Surge/AI.list` | `Mihomo/AI.yaml` |
 | `Speedtest` | `1428` | `Surge/Speedtest.list` | `Mihomo/Speedtest.yaml` |
 | `Crypto` | `369` | `Surge/Crypto.list` | `Mihomo/Crypto.yaml` |
 | `Google` | `955` | `Surge/Google.list` | `Mihomo/Google.yaml` |

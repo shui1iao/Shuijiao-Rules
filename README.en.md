@@ -9,16 +9,16 @@ Personal Surge / Mihomo routing rules for Shuijiao. The repository intentionally
 - Same content: files with the same name share the same normalized rules; only the wrapper format differs
 - CDN is merged into `Proxy`
 - MTProto DC mapping: `Surge/mtproto-dc-config.json` is regenerated daily with Surge's official generator
-- Updated: `2026-11-29`
+- Updated: `2026-12-07`
 
 ## Rule files
 
 | Rule | Count | Surge | Mihomo |
 |---|---:|---|---|
-| `Telegram` | `54` | `Surge/Telegram.list` | `Mihomo/Telegram.yaml` |
+| `Telegram` | `49` | `Surge/Telegram.list` | `Mihomo/Telegram.yaml` |
 | `GitHub` | `62` | `Surge/GitHub.list` | `Mihomo/GitHub.yaml` |
 | `AWS` | `245` | `Surge/AWS.list` | `Mihomo/AWS.yaml` |
-| `AI` | `443` | `Surge/AI.list` | `Mihomo/AI.yaml` |
+| `AI` | `445` | `Surge/AI.list` | `Mihomo/AI.yaml` |
 | `Speedtest` | `1428` | `Surge/Speedtest.list` | `Mihomo/Speedtest.yaml` |
 | `Crypto` | `369` | `Surge/Crypto.list` | `Mihomo/Crypto.yaml` |
 | `Google` | `955` | `Surge/Google.list` | `Mihomo/Google.yaml` |

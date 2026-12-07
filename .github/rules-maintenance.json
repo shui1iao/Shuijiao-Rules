@@ -11,12 +11,13 @@
   "ads_only_source": "TG-Twilight/AWAvenue-Ads-Rule",
   "lineage_note": "MetaCubeX and ACL may derive individual rules from other listed sources; shared ancestry is not independent proof. A reference does not imply automatic union.",
   "policy": {
-    "AI": "Include Gemini/Bard/AI Studio/Gemini API/Code Assist and dedicated Workspace Gemini endpoints per user decision 2026-11-03, superseding the previous exclusion. Keep oaistatsig.com and other existing AI products. Do not add shared apis.google.com, blanket Google suffixes or broad Gemini keywords; unrelated homonyms keep their existing categories.",
+    "AI": "Include Gemini/Bard/AI Studio/Gemini API/Code Assist and dedicated Workspace Gemini endpoints per user decision 2026-11-03, superseding the previous exclusion. Keep oaistatsig.com and other existing AI products. Do not add shared apis.google.com, blanket Google suffixes or broad Gemini keywords; unrelated homonyms keep their existing categories. Per user request 2026-12-07, AI also carries DOMAIN,stun.cloudflare.com and DOMAIN-SUFFIX,hcaptcha.com so WebRTC STUN and hCaptcha used around Claude share the AI exit; keep them even if upstream AI sources omit them.",
     "AWS": "AWS and Amazon ecosystem domains/services, including shopping and Prime Video. No consumer-product exclusion. Retain original domain category scope; do not automatically import cloud-tenant CIDR catalogs.",
     "AppleCN": "No iCloud; keep existing minimal China Apple direct scope.",
     "Ads": "Exact sole-source AWAvenue RULE-SET content, including upstream removals.",
     "Proxy": "Includes CDN; check new candidates against LAN/AppleCN/China direct rules. Do not use whole ICANN generic TLDs as a mainland-location assertion.",
-    "PayPal": "Dedicated PayPal ecosystem ruleset requested by user on 2026-11-19. Covers PayPal, PayPalObjects, Braintree (including braintree-api.com), Venmo, Xoom, Hyperwallet (hyperwallet.com, paylution.com), Honey (joinhoney.com), Chargehound, Simility, Swift Financial, LoanBuilder, and KrakenJS. Keep existing Pay ruleset intact for backward compatibility. Exclude unsupported USER-AGENT rules and do not merge non-PayPal payment providers or shared third-party CAPTCHA/CDN domains."
+    "PayPal": "Dedicated PayPal ecosystem ruleset requested by user on 2026-11-19. Covers PayPal, PayPalObjects, Braintree (including braintree-api.com), Venmo, Xoom, Hyperwallet (hyperwallet.com, paylution.com), Honey (joinhoney.com), Chargehound, Simility, Swift Financial, LoanBuilder, and KrakenJS. Keep existing Pay ruleset intact for backward compatibility. Exclude unsupported USER-AGENT rules and do not merge non-PayPal payment providers or shared third-party CAPTCHA/CDN domains.",
+    "Telegram": "Per user request 2026-12-07, every IP-CIDR/IP-CIDR6/IP-ASN rule keeps no-resolve; do not re-add resolving IP-ASN variants from upstream (they make unmatched domains resolve locally and leak DNS)."
   },
   "sources": {
     "e221cd7718e7999a": {
@@ -3193,7 +3194,7 @@
         "ff7a4d400aca1340"
       ],
       "selection": "Dedicated AI products including Gemini/Bard, AI Studio, Gemini API, Code Assist and Workspace Gemini endpoints, plus existing Freebuff/Codebuff, Flow and NotebookLM. Preserve baseline manual entries and suppress only new redundant rules. See gemini_update for the targeted 2026-11-03 policy change; the checked_date and weekly delta below still refer to the last full weekly review.",
-      "rule_count": 443,
+      "rule_count": 445,
       "gemini_update": {
         "date": "2026-11-03",
         "scope": "Gemini-only addition requested by the user; not a full weekly source refresh. Supersedes historical Gemini exclusions elsewhere in this manifest.",
@@ -3248,7 +3249,19 @@
       "excluded_candidates": [
         "DOMAIN,inference.codeium.com removed by Sukka ai.conf (already covered by DOMAIN-SUFFIX,codeium.com; no baseline deletion)",
         "OpenAI chatgpt-voice.json / Sukka List/ip/ai.conf 444 /32 cloud IPs (+421/-2 vs 25 baseline IPs; +33 since 2026-11-22; held intact above 20% gate, no truncation)"
-      ]
+      ],
+      "manual_update_20261207": {
+        "date": "2026-12-07",
+        "scope": "Targeted user request; not a weekly source refresh.",
+        "before": 443,
+        "added": [
+          "DOMAIN,stun.cloudflare.com",
+          "DOMAIN-SUFFIX,hcaptcha.com"
+        ],
+        "removed": [],
+        "published": true,
+        "note": "hcaptcha.com remains in Proxy as well; AI is matched first in the recommended order."
+      }
     },
     "AWS": {
       "source_refs": [
@@ -3381,13 +3394,28 @@
         "ff7ec32f94d5dcc4"
       ],
       "selection": "Dedicated product categories; preserve baseline manual entries; skip redundant matches and unsupported expressions without widening.",
-      "rule_count": 54,
+      "rule_count": 49,
       "added": 0,
       "removed": 0,
       "change_percent": 0.0,
       "checked_date": "2026-11-29",
       "checked_source_count": 11,
-      "unchanged_reason": "All 11 Telegram upstream sources (including official core.telegram.org CIDR list) unchanged."
+      "unchanged_reason": "All 11 Telegram upstream sources (including official core.telegram.org CIDR list) unchanged.",
+      "manual_update_20261207": {
+        "date": "2026-12-07",
+        "scope": "Targeted user request; not a weekly source refresh.",
+        "before": 54,
+        "added": [],
+        "removed": [
+          "IP-ASN,211157",
+          "IP-ASN,44907",
+          "IP-ASN,59930",
+          "IP-ASN,62014",
+          "IP-ASN,62041"
+        ],
+        "published": true,
+        "note": "Each removed rule already existed with no-resolve; only the resolving duplicates were dropped."
+      }
     },
     "LAN": {
       "source_refs": [
