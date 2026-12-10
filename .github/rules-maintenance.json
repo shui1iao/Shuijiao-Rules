@@ -16,7 +16,7 @@
     "AWS": "AWS and Amazon ecosystem domains/services, including shopping and Prime Video. No consumer-product exclusion. Retain original domain category scope; do not automatically import cloud-tenant CIDR catalogs.",
     "AppleCN": "No iCloud; keep existing minimal China Apple direct scope.",
     "Ads": "Exact sole-source AWAvenue RULE-SET content, including upstream removals.",
-    "Proxy": "Includes CDN; check new candidates against LAN/AppleCN/China direct rules. Do not use whole ICANN generic TLDs as a mainland-location assertion. User-requested manual exception 2026-12-10: preserve DOMAIN-SUFFIX,ccb223.cn. China includes DOMAIN-SUFFIX,cn, so consumers need the specific Proxy exception before China; leave China and other rules unchanged.",
+    "Proxy": "Includes CDN; check new candidates against LAN/AppleCN/China direct rules. Do not use whole ICANN generic TLDs as a mainland-location assertion. User-requested manual exception 2026-12-10: preserve DOMAIN-SUFFIX,ccb233.cn. China includes DOMAIN-SUFFIX,cn, so consumers need the specific Proxy exception before China; leave China and other rules unchanged.",
     "PayPal": "Dedicated PayPal ecosystem ruleset requested by user on 2026-11-19. Covers PayPal, PayPalObjects, Braintree (including braintree-api.com), Venmo, Xoom, Hyperwallet (hyperwallet.com, paylution.com), Honey (joinhoney.com), Chargehound, Simility, Swift Financial, LoanBuilder, and KrakenJS. Keep existing Pay ruleset intact for backward compatibility. Exclude unsupported USER-AGENT rules and do not merge non-PayPal payment providers or shared third-party CAPTCHA/CDN domains.",
     "Telegram": "Per user request 2026-12-07, every IP-CIDR/IP-CIDR6/IP-ASN rule keeps no-resolve; do not re-add resolving IP-ASN variants from upstream (they make unmatched domains resolve locally and leak DNS)."
   },
@@ -3792,7 +3792,7 @@
         "date": "2026-12-10",
         "scope": "Targeted user request; not a weekly source refresh.",
         "before": 12748,
-        "added": ["DOMAIN-SUFFIX,ccb223.cn"],
+        "added": ["DOMAIN-SUFFIX,ccb233.cn"],
         "removed": [],
         "publication_authorized": true,
         "note": "China suffix cn matches first in the default order; document a specific consumer-side Proxy override before China. China unchanged."

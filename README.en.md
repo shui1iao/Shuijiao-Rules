@@ -37,7 +37,7 @@ Personal Surge / Mihomo routing rules for Shuijiao. The repository intentionally
 
 `Emby` is an optional standalone manual ruleset: keyword `longemby` and domain suffixes `lite.cn2gias.uk`, `dragonli.misaka.be`, and `guanlan.org`. Place it before generic rules when used; do not automatically expand it to other Emby sites.
 
-`ccb223.cn` is a manual Proxy exception. Since `China` contains `DOMAIN-SUFFIX,cn`, add `DOMAIN-SUFFIX,ccb223.cn,Proxy` before `China` when using the default order; otherwise it matches DIRECT first. Do not move the entire Proxy ruleset ahead of China.
+`ccb233.cn` is a manual Proxy exception. Since `China` contains `DOMAIN-SUFFIX,cn`, add `DOMAIN-SUFFIX,ccb233.cn,Proxy` before `China` when using the default order; otherwise it matches DIRECT first. Do not move the entire Proxy ruleset ahead of China.
 
 ## Recommended order
 

@@ -95,7 +95,7 @@ def validate(baseline=None):
  # Manual Emby scope and Proxy exception requested on 2026-12-10.
  for rule in ['DOMAIN-KEYWORD,longemby','DOMAIN-SUFFIX,lite.cn2gias.uk','DOMAIN-SUFFIX,dragonli.misaka.be','DOMAIN-SUFFIX,guanlan.org']:
   assert rule in allrules['Emby'],('Emby manual rule',rule)
- assert 'DOMAIN-SUFFIX,ccb223.cn' in allrules['Proxy'],'missing Proxy manual exception'
+ assert 'DOMAIN-SUFFIX,ccb233.cn' in allrules['Proxy'],'missing Proxy manual exception'
  # Ads follows AWAvenue exactly; unrelated homonyms must not be removed by AI filtering,
  # but an upstream Ads removal must not be blocked by a permanently hardcoded entry.
  subprocess.run(['git','diff','--check'],cwd=ROOT,check=True)
