@@ -9,7 +9,7 @@ import argparse, collections, ipaddress, json, pathlib, re, subprocess
 import yaml
 from typing import Any
 ROOT=pathlib.Path(__file__).resolve().parents[2]
-EXPECTED={'AI','AWS','Ads','Apple','AppleCN','China','Crypto','Douyin','Game','GitHub','Google','LAN','Pay','PayPal','Proxy','Speedtest','Streaming','Telegram'}
+EXPECTED={'AI','AWS','Ads','Apple','AppleCN','China','Crypto','Douyin','Emby','Game','GitHub','Google','LAN','Pay','PayPal','Proxy','Speedtest','Streaming','Telegram'}
 TYPES={'DOMAIN','DOMAIN-SUFFIX','DOMAIN-KEYWORD','DOMAIN-WILDCARD','IP-CIDR','IP-CIDR6','IP-ASN','PROCESS-NAME'}
 # User policy changed on 2026-11-03: include Gemini's dedicated services,
 # without turning AI into a catch-all for unrelated Google traffic.
@@ -92,6 +92,10 @@ def validate(baseline=None):
   assert matches(allrules['PayPal'],domain),('PayPal coverage',domain)
  for domain in ['alipay.com','stripe.com','wise.com','visa.com','mastercard.com']:
   assert not matches(allrules['PayPal'],domain),('PayPal non-PayPal payment exclusion',domain)
+ # Manual Emby scope and Proxy exception requested on 2026-12-10.
+ for rule in ['DOMAIN-KEYWORD,longemby','DOMAIN-SUFFIX,lite.cn2gias.uk','DOMAIN-SUFFIX,dragonli.misaka.be','DOMAIN-SUFFIX,guanlan.org']:
+  assert rule in allrules['Emby'],('Emby manual rule',rule)
+ assert 'DOMAIN-SUFFIX,ccb223.cn' in allrules['Proxy'],'missing Proxy manual exception'
  # Ads follows AWAvenue exactly; unrelated homonyms must not be removed by AI filtering,
  # but an upstream Ads removal must not be blocked by a permanently hardcoded entry.
  subprocess.run(['git','diff','--check'],cwd=ROOT,check=True)

@@ -11,11 +11,12 @@
   "ads_only_source": "TG-Twilight/AWAvenue-Ads-Rule",
   "lineage_note": "MetaCubeX and ACL may derive individual rules from other listed sources; shared ancestry is not independent proof. A reference does not imply automatic union.",
   "policy": {
+    "Emby": "User-requested standalone manual ruleset (2026-12-10): DOMAIN-KEYWORD,longemby and suffixes lite.cn2gias.uk, dragonli.misaka.be, guanlan.org. Preserve these entries; do not automatically expand to other Emby sites.",
     "AI": "Include Gemini/Bard/AI Studio/Gemini API/Code Assist and dedicated Workspace Gemini endpoints per user decision 2026-11-03, superseding the previous exclusion. Keep oaistatsig.com and other existing AI products. Do not add shared apis.google.com, blanket Google suffixes or broad Gemini keywords; unrelated homonyms keep their existing categories. Per user request 2026-12-07, AI also carries DOMAIN,stun.cloudflare.com, DOMAIN-SUFFIX,hcaptcha.com and the aiip.si Claude exit checker (DOMAIN-SUFFIX,aiip.si) so WebRTC STUN and hCaptcha used around Claude share the AI exit; keep them even if upstream AI sources omit them.",
     "AWS": "AWS and Amazon ecosystem domains/services, including shopping and Prime Video. No consumer-product exclusion. Retain original domain category scope; do not automatically import cloud-tenant CIDR catalogs.",
     "AppleCN": "No iCloud; keep existing minimal China Apple direct scope.",
     "Ads": "Exact sole-source AWAvenue RULE-SET content, including upstream removals.",
-    "Proxy": "Includes CDN; check new candidates against LAN/AppleCN/China direct rules. Do not use whole ICANN generic TLDs as a mainland-location assertion.",
+    "Proxy": "Includes CDN; check new candidates against LAN/AppleCN/China direct rules. Do not use whole ICANN generic TLDs as a mainland-location assertion. User-requested manual exception 2026-12-10: preserve DOMAIN-SUFFIX,ccb223.cn. China includes DOMAIN-SUFFIX,cn, so consumers need the specific Proxy exception before China; leave China and other rules unchanged.",
     "PayPal": "Dedicated PayPal ecosystem ruleset requested by user on 2026-11-19. Covers PayPal, PayPalObjects, Braintree (including braintree-api.com), Venmo, Xoom, Hyperwallet (hyperwallet.com, paylution.com), Honey (joinhoney.com), Chargehound, Simility, Swift Financial, LoanBuilder, and KrakenJS. Keep existing Pay ruleset intact for backward compatibility. Exclude unsupported USER-AGENT rules and do not merge non-PayPal payment providers or shared third-party CAPTCHA/CDN domains.",
     "Telegram": "Per user request 2026-12-07, every IP-CIDR/IP-CIDR6/IP-ASN rule keeps no-resolve; do not re-add resolving IP-ASN variants from upstream (they make unmatched domains resolve locally and leak DNS)."
   },
@@ -3133,6 +3134,18 @@
     }
   },
   "categories": {
+    "Emby": {
+      "source_refs": [],
+      "selection": "Explicit user-supplied manual rules only; not an upstream refresh.",
+      "rule_count": 4,
+      "checked_date": "2026-12-10",
+      "checked_source_count": 0,
+      "creation_note": {
+        "date": "2026-12-10",
+        "scope": "Standalone Emby ruleset requested by user; no other Emby domains inferred.",
+        "manual_rules": ["DOMAIN-SUFFIX,dragonli.misaka.be", "DOMAIN-SUFFIX,guanlan.org", "DOMAIN-SUFFIX,lite.cn2gias.uk", "DOMAIN-KEYWORD,longemby"]
+      }
+    },
     "AI": {
       "source_refs": [
         "011deda9f44acdaf",
@@ -3774,7 +3787,16 @@
         "13 Sukka CDN removals (dead/old CDN hosts) retained per policy not to delete baseline entries on single-source absence",
         "MetaCubeX geolocation-!cn catch-up items already reviewed and excluded on 2026-11-22 (brand gTLDs hkt/pccw, universalbeijingresort.com, bulk NBCUniversal corporate sub-sites)"
       ],
-      "rule_count": 12748,
+      "rule_count": 12749,
+      "manual_update_20261210": {
+        "date": "2026-12-10",
+        "scope": "Targeted user request; not a weekly source refresh.",
+        "before": 12748,
+        "added": ["DOMAIN-SUFFIX,ccb223.cn"],
+        "removed": [],
+        "publication_authorized": true,
+        "note": "China suffix cn matches first in the default order; document a specific consumer-side Proxy override before China. China unchanged."
+      },
       "added": 14,
       "removed": 0,
       "change_percent": 0.11,
@@ -3831,7 +3853,7 @@
     "command": "python3 -B .github/scripts/validate-rules.py",
     "python_dependency": "PyYAML",
     "unit_tests": "python3 -B -m unittest discover -s .github/scripts -p test_*.py",
-    "rule_pair_count": 18,
+    "rule_pair_count": 19,
     "all_rulesets_checked": true,
     "changed_rulesets": 4,
     "traffic_tested": false

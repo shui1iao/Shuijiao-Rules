@@ -9,7 +9,7 @@ Personal Surge / Mihomo routing rules for Shuijiao. The repository intentionally
 - Same content: files with the same name share the same normalized rules; only the wrapper format differs
 - CDN is merged into `Proxy`
 - MTProto DC mapping: `Surge/mtproto-dc-config.json` is regenerated daily with Surge's official generator
-- Updated: `2026-12-07`
+- Updated: `2026-12-10`
 
 ## Rule files
 
@@ -24,7 +24,7 @@ Personal Surge / Mihomo routing rules for Shuijiao. The repository intentionally
 | `Google` | `955` | `Surge/Google.list` | `Mihomo/Google.yaml` |
 | `Apple` | `187` | `Surge/Apple.list` | `Mihomo/Apple.yaml` |
 | `AppleCN` | `8` | `Surge/AppleCN.list` | `Mihomo/AppleCN.yaml` |
-| `Proxy` | `12748` | `Surge/Proxy.list` | `Mihomo/Proxy.yaml` |
+| `Proxy` | `12749` | `Surge/Proxy.list` | `Mihomo/Proxy.yaml` |
 | `China` | `8024` | `Surge/China.list` | `Mihomo/China.yaml` |
 | `Douyin` | `77` | `Surge/Douyin.list` | `Mihomo/Douyin.yaml` |
 | `LAN` | `174` | `Surge/LAN.list` | `Mihomo/LAN.yaml` |
@@ -33,6 +33,11 @@ Personal Surge / Mihomo routing rules for Shuijiao. The repository intentionally
 | `Game` | `770` | `Surge/Game.list` | `Mihomo/Game.yaml` |
 | `Pay` | `495` | `Surge/Pay.list` | `Mihomo/Pay.yaml` |
 | `PayPal` | `252` | `Surge/PayPal.list` | `Mihomo/PayPal.yaml` |
+| `Emby` | `4` | `Surge/Emby.list` | `Mihomo/Emby.yaml` |
+
+`Emby` is an optional standalone manual ruleset: keyword `longemby` and domain suffixes `lite.cn2gias.uk`, `dragonli.misaka.be`, and `guanlan.org`. Place it before generic rules when used; do not automatically expand it to other Emby sites.
+
+`ccb223.cn` is a manual Proxy exception. Since `China` contains `DOMAIN-SUFFIX,cn`, add `DOMAIN-SUFFIX,ccb223.cn,Proxy` before `China` when using the default order; otherwise it matches DIRECT first. Do not move the entire Proxy ruleset ahead of China.
 
 ## Recommended order
 
@@ -78,7 +83,7 @@ This file maps Telegram DC IDs to current production endpoints; it does not repl
 
 ## Multi-source maintenance and validation
 
-- Check all 18 categories on each refresh. Preserve the date of a file whose effective rule content is unchanged.
+- Check all 19 categories on each refresh. Preserve the date of a file whose effective rule content is unchanged.
 - Weekly maintenance on 2026-11-29: `Proxy` +14 (2 Sukka CDN hosts, 3 corroborated GFWList domains, `soundcloud.cloud`, and 8 verified overseas dev/CDN/game-voice and Russian telecom cloud domains from v2fly), `China` +11 (5 v2fly mainland Wahlap and iCC Grow domains, plus 6 Focus Technology/Made-in-China and Tencent GCloud domains corroborated by ACL4SSR and v2fly), `Speedtest` +3 (exact Sukka test nodes), and `AI` +2 (Google Gemma `gemma.ai` and DevMachine `devmachine.ai`); no removals, and the other 14 categories (including `Ads`, whose upstream `#221` change only added `no-resolve` already normalized here) retain their content and dates. Continue holding the OpenAI `chatgpt-voice.json` / Sukka `ai.conf` IP burst (now 444 `/32` endpoints, +421/-2 vs baseline) intact for human review without truncation; suppress redundant `debian.map.fastlydns.net`, `.ru`/`.gg` and 12 keyword-covered speedtest nodes, and exclude 3 new `AmazonIp.list` cloud CIDRs per AWS domain-only policy.
 - Weekly maintenance on 2026-11-22: `China` +31 (verified v2fly mainland Ping An/YiQianBao, Changyou, 58/Anjuke, Hypergryph CN `@-!cn`, BaishanCloud, Fazhi, FAW-VW, and Lenovo domains), `Proxy` +27 (4 Sukka CDN domains, 16 corroborated GFW media/service domains, `yandex-bank.net`, and 6 verified overseas dev/AI/game domains from v2fly), `Ads` +14 (exact AWAvenue sync), `Speedtest` +5 (exact Sukka test nodes), `AI` +3 (`cloud.zed.dev`, Gemini Code Assist `daily-cloudcode-pa.sandbox.googleapis.com`, `elevenlabsusercontent.com`), and `Crypto` +1 (`debot.ai`); no removals, and the other 12 categories retain their content and dates. Continue holding the OpenAI `chatgpt-voice.json` / Sukka `ai.conf` IP burst (now 411 `/32` endpoints, +388/-2 vs baseline) intact for human review without truncation; exclude `DOMAIN-KEYWORD,antigravity`, `builds.dotnet.microsoft.com` (China `microsoft` keyword conflict), brand gTLDs `hkt`/`pccw`, `universalbeijingresort.com`, bulk NBCUniversal corporate sub-sites, and uncorroborated ACL4SSR-only aggregate additions.
 - Targeted addition on 2026-11-19: added standalone `PayPal` ruleset (252 rules) at the user's request, combining `blackmatrix7/PayPal`, `v2fly/data/paypal`, and `MetaCubeX/paypal.list` (dropping unsupported `USER-AGENT` and keeping exact `DOMAIN` for `venmo.s3.amazonaws.com`), plus TLS-verified `O=PayPal, Inc.` domains (`braintree-api.com`, `hyperwallet.com`, `paylution.com`, `joinhoney.com`, `chargehound.com`). Preserved `Pay` and all other 16 categories unchanged.

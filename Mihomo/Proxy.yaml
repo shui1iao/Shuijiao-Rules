@@ -1,5 +1,5 @@
 # NAME: Proxy
-# UPDATED: 2026-11-29
+# UPDATED: 2026-12-10
 # SOURCE: SukkaW/Surge, blackmatrix7/ios_rule_script, v2fly/domain-list-community, ACL4SSR/ACL4SSR, MetaCubeX/meta-rules-dat, Shuijiao manual overrides
 payload:
   - DOMAIN,0x0.st
@@ -4550,6 +4550,7 @@ payload:
   - DOMAIN-SUFFIX,cbsnews.com
   - DOMAIN-SUFFIX,cbsnewsstatic.com
   - DOMAIN-SUFFIX,cc.com
+  - DOMAIN-SUFFIX,ccb223.cn
   - DOMAIN-SUFFIX,cccat.cc
   - DOMAIN-SUFFIX,cccat.co
   - DOMAIN-SUFFIX,cccat.io

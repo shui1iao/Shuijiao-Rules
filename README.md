@@ -11,7 +11,7 @@
 - 内容一致：同名的 Surge 与 Mihomo 文件使用同一份规则内容，只是文件格式不同
 - CDN 规则：已经合并进 `Proxy`，不单独提供 `CDN` 文件
 - MTProto DC 配置：使用 Surge 官方生成器每日自动更新 `Surge/mtproto-dc-config.json`
-- 更新时间：`2026-12-07`
+- 更新时间：`2026-12-10`
 
 ## 规则列表
 
@@ -26,7 +26,7 @@
 | `Google` | `955` | `Surge/Google.list` | `Mihomo/Google.yaml` |
 | `Apple` | `187` | `Surge/Apple.list` | `Mihomo/Apple.yaml` |
 | `AppleCN` | `8` | `Surge/AppleCN.list` | `Mihomo/AppleCN.yaml` |
-| `Proxy` | `12748` | `Surge/Proxy.list` | `Mihomo/Proxy.yaml` |
+| `Proxy` | `12749` | `Surge/Proxy.list` | `Mihomo/Proxy.yaml` |
 | `China` | `8024` | `Surge/China.list` | `Mihomo/China.yaml` |
 | `Douyin` | `77` | `Surge/Douyin.list` | `Mihomo/Douyin.yaml` |
 | `LAN` | `174` | `Surge/LAN.list` | `Mihomo/LAN.yaml` |
@@ -35,6 +35,7 @@
 | `Game` | `770` | `Surge/Game.list` | `Mihomo/Game.yaml` |
 | `Pay` | `495` | `Surge/Pay.list` | `Mihomo/Pay.yaml` |
 | `PayPal` | `252` | `Surge/PayPal.list` | `Mihomo/PayPal.yaml` |
+| `Emby` | `4` | `Surge/Emby.list` | `Mihomo/Emby.yaml` |
 
 ## 分类说明
 
@@ -56,6 +57,9 @@
 - `Game`：备用游戏平台规则，覆盖 Steam、Epic、Battle.net、Xbox、PlayStation、Nintendo、EA、Ubisoft、Riot、Rockstar、GeForce Now 等。
 - `Pay`：备用传统支付规则，覆盖 PayPal、Stripe、Wise、Revolut、Visa、Mastercard、American Express、Payoneer、Airwallex 等。
 - `PayPal`：独立 PayPal 生态规则，覆盖 PayPal 主站与静态资源（`paypalobjects.com`）、PayPal.me、Braintree（含 `braintree-api.com`）、Venmo、Xoom、Hyperwallet（`hyperwallet.com`、`paylution.com`）、Honey（`joinhoney.com`）、Chargehound 等，方便为 PayPal 单独指定节点，不混入其他支付平台。
+
+- `Emby`：独立的自用 Emby 规则集，仅包含人工指定的 `longemby` 关键词及 `lite.cn2gias.uk`、`dragonli.misaka.be`、`guanlan.org` 域名后缀；按需引用并放在通用规则之前，不自动扩充其他 Emby 站点。
+- `Proxy` 中的 `ccb223.cn` 是人工代理例外：当前 `China` 包含 `DOMAIN-SUFFIX,cn`，使用默认顺序时须在 `China` 前额外添加 `DOMAIN-SUFFIX,ccb223.cn,Proxy`，否则会先命中直连。无需将整个 `Proxy` 前移。
 
 ## 推荐优先级
 
@@ -140,7 +144,7 @@ rules:
 
 ## 多源维护与校验
 
-- 每次逐项检查全部 18 个规则集；无有效差异的文件保留原日期，不为凑更新而改动。
+- 每次逐项检查全部 19 个规则集；无有效差异的文件保留原日期，不为凑更新而改动。
 - 2026-11-29 周维护：`Proxy` +14（Sukka CDN 2 条、GFWList 交叉核实 3 条、`soundcloud.cloud` 及 v2fly 海外开发/CDN/游戏语音与俄语电信云 8 条），`China` +11（v2fly 华立科技与 iCC Grow 5 条，及 ACL4SSR 与 v2fly 交叉印证的焦点科技/中国制造网与腾讯游戏 GCloud 6 条），`Speedtest` +3（Sukka 精确测速节点），`AI` +2（Google Gemma `gemma.ai`、DevMachine `devmachine.ai`）；无删除，其余 14 类（含仅补充 `no-resolve` 与现行内容一致的 `Ads`）保留原内容与日期。OpenAI `chatgpt-voice.json` / Sukka `ai.conf` IP（现 444 条 `/32`，相对基线 +421/-2）继续整组暂缓待审、不截断导入；已覆盖的 12 条测速节点、`debian.map.fastlydns.net`、`.ru`/`.gg` 项及 `AmazonIp.list` 新增 3 段云 CIDR 不重复或按策略排除。
 - 2026-11-22 周维护：`China` +31（补齐 v2fly 明确标注的平安/壹钱包、畅游、58/安居客、鹰角国服 `@-!cn`、白山云、法至科技、一汽-大众与联想等大陆域名），`Proxy` +27（Sukka CDN 4 条、GFW 交叉核实港台海外媒体与服务 16 条、`yandex-bank.net` 及 v2fly 海外开发/AI/游戏 6 条），`Ads` +14（同步 AWAvenue），`Speedtest` +5（Sukka 精确测速节点），`AI` +3（`cloud.zed.dev`、Gemini Code Assist 专用 `daily-cloudcode-pa.sandbox.googleapis.com`、`elevenlabsusercontent.com`），`Crypto` +1（`debot.ai`）；无删除，其余 12 类核对无差异保留原内容与日期。OpenAI `chatgpt-voice.json` / Sukka `ai.conf` IP（现 411 条 `/32`，相对基线仍 +388/-2）继续整组暂缓待审、不截断导入；排除泛化 `DOMAIN-KEYWORD,antigravity`、与 China 冲突的 `builds.dotnet.microsoft.com`、品牌顶级域 `hkt`/`pccw`、`universalbeijingresort.com`、单源批量 NBCUniversal 企业子站及 ACL4SSR 独有未佐证项。
 - 2026-11-19 定向新增：按用户要求新增独立 `PayPal` 规则集（252 条），整合 `blackmatrix7/PayPal`、`v2fly/data/paypal` 与 `MetaCubeX/paypal.list`（剔除 Mihomo 不支持的 `USER-AGENT`，`venmo.s3.amazonaws.com` 保持精确 `DOMAIN`），并补充 TLS 证书实证归属 `PayPal, Inc.` 的 `braintree-api.com`、`hyperwallet.com`、`paylution.com`、`joinhoney.com`、`chargehound.com`；原有 `Pay` 及其他 16 类规则集保持原内容与日期不变。
