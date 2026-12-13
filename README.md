@@ -11,7 +11,7 @@
 - 内容一致：同名的 Surge 与 Mihomo 文件使用同一份规则内容，只是文件格式不同
 - CDN 规则：已经合并进 `Proxy`，不单独提供 `CDN` 文件
 - MTProto DC 配置：使用 Surge 官方生成器每日自动更新 `Surge/mtproto-dc-config.json`
-- 更新时间：`2026-12-10`
+- 更新时间：`2026-12-13`
 
 ## 规则列表
 
@@ -20,17 +20,17 @@
 | `Telegram` | `49` | `Surge/Telegram.list` | `Mihomo/Telegram.yaml` |
 | `GitHub` | `62` | `Surge/GitHub.list` | `Mihomo/GitHub.yaml` |
 | `AWS` | `245` | `Surge/AWS.list` | `Mihomo/AWS.yaml` |
-| `AI` | `446` | `Surge/AI.list` | `Mihomo/AI.yaml` |
-| `Speedtest` | `1428` | `Surge/Speedtest.list` | `Mihomo/Speedtest.yaml` |
-| `Crypto` | `369` | `Surge/Crypto.list` | `Mihomo/Crypto.yaml` |
+| `AI` | `463` | `Surge/AI.list` | `Mihomo/AI.yaml` |
+| `Speedtest` | `1439` | `Surge/Speedtest.list` | `Mihomo/Speedtest.yaml` |
+| `Crypto` | `373` | `Surge/Crypto.list` | `Mihomo/Crypto.yaml` |
 | `Google` | `955` | `Surge/Google.list` | `Mihomo/Google.yaml` |
-| `Apple` | `187` | `Surge/Apple.list` | `Mihomo/Apple.yaml` |
+| `Apple` | `188` | `Surge/Apple.list` | `Mihomo/Apple.yaml` |
 | `AppleCN` | `8` | `Surge/AppleCN.list` | `Mihomo/AppleCN.yaml` |
-| `Proxy` | `12749` | `Surge/Proxy.list` | `Mihomo/Proxy.yaml` |
-| `China` | `8024` | `Surge/China.list` | `Mihomo/China.yaml` |
+| `Proxy` | `12766` | `Surge/Proxy.list` | `Mihomo/Proxy.yaml` |
+| `China` | `8108` | `Surge/China.list` | `Mihomo/China.yaml` |
 | `Douyin` | `77` | `Surge/Douyin.list` | `Mihomo/Douyin.yaml` |
 | `LAN` | `174` | `Surge/LAN.list` | `Mihomo/LAN.yaml` |
-| `Ads` | `998` | `Surge/Ads.list` | `Mihomo/Ads.yaml` |
+| `Ads` | `997` | `Surge/Ads.list` | `Mihomo/Ads.yaml` |
 | `Streaming` | `1944` | `Surge/Streaming.list` | `Mihomo/Streaming.yaml` |
 | `Game` | `770` | `Surge/Game.list` | `Mihomo/Game.yaml` |
 | `Pay` | `495` | `Surge/Pay.list` | `Mihomo/Pay.yaml` |
@@ -145,6 +145,7 @@ rules:
 ## 多源维护与校验
 
 - 每次逐项检查全部 19 个规则集；无有效差异的文件保留原日期，不为凑更新而改动。
+- 2026-12-13 周维护：`China` +84（轨道交通、支付、教育、家电等），`AI` +17（含 5 个 AI Studio / Gemini Code Assist 精确端点），`Proxy` +17（海外服务与 CDN），`Speedtest` +11（精确节点），`Crypto` +4（Bybit），`Apple` +1（iCloud CDN，仅国际规则），`Ads` -1（AWAvenue 撤销误拦抖音图片的 `p3-tt.byteimg.com`）。其余 12 类保留原内容和日期，含人工核对的 `Emby` 4 条。OpenAI 语音 IP 仍整组待审（859 个地址，相对基线 +836/-2）；不引入遥测、直连冲突或未经佐证的汇总项。
 - 2026-11-29 周维护：`Proxy` +14（Sukka CDN 2 条、GFWList 交叉核实 3 条、`soundcloud.cloud` 及 v2fly 海外开发/CDN/游戏语音与俄语电信云 8 条），`China` +11（v2fly 华立科技与 iCC Grow 5 条，及 ACL4SSR 与 v2fly 交叉印证的焦点科技/中国制造网与腾讯游戏 GCloud 6 条），`Speedtest` +3（Sukka 精确测速节点），`AI` +2（Google Gemma `gemma.ai`、DevMachine `devmachine.ai`）；无删除，其余 14 类（含仅补充 `no-resolve` 与现行内容一致的 `Ads`）保留原内容与日期。OpenAI `chatgpt-voice.json` / Sukka `ai.conf` IP（现 444 条 `/32`，相对基线 +421/-2）继续整组暂缓待审、不截断导入；已覆盖的 12 条测速节点、`debian.map.fastlydns.net`、`.ru`/`.gg` 项及 `AmazonIp.list` 新增 3 段云 CIDR 不重复或按策略排除。
 - 2026-11-22 周维护：`China` +31（补齐 v2fly 明确标注的平安/壹钱包、畅游、58/安居客、鹰角国服 `@-!cn`、白山云、法至科技、一汽-大众与联想等大陆域名），`Proxy` +27（Sukka CDN 4 条、GFW 交叉核实港台海外媒体与服务 16 条、`yandex-bank.net` 及 v2fly 海外开发/AI/游戏 6 条），`Ads` +14（同步 AWAvenue），`Speedtest` +5（Sukka 精确测速节点），`AI` +3（`cloud.zed.dev`、Gemini Code Assist 专用 `daily-cloudcode-pa.sandbox.googleapis.com`、`elevenlabsusercontent.com`），`Crypto` +1（`debot.ai`）；无删除，其余 12 类核对无差异保留原内容与日期。OpenAI `chatgpt-voice.json` / Sukka `ai.conf` IP（现 411 条 `/32`，相对基线仍 +388/-2）继续整组暂缓待审、不截断导入；排除泛化 `DOMAIN-KEYWORD,antigravity`、与 China 冲突的 `builds.dotnet.microsoft.com`、品牌顶级域 `hkt`/`pccw`、`universalbeijingresort.com`、单源批量 NBCUniversal 企业子站及 ACL4SSR 独有未佐证项。
 - 2026-11-19 定向新增：按用户要求新增独立 `PayPal` 规则集（252 条），整合 `blackmatrix7/PayPal`、`v2fly/data/paypal` 与 `MetaCubeX/paypal.list`（剔除 Mihomo 不支持的 `USER-AGENT`，`venmo.s3.amazonaws.com` 保持精确 `DOMAIN`），并补充 TLS 证书实证归属 `PayPal, Inc.` 的 `braintree-api.com`、`hyperwallet.com`、`paylution.com`、`joinhoney.com`、`chargehound.com`；原有 `Pay` 及其他 16 类规则集保持原内容与日期不变。

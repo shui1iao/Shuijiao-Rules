@@ -1,5 +1,5 @@
 # NAME: Speedtest
-# UPDATED: 2026-11-29
+# UPDATED: 2026-12-13
 # SOURCE: SukkaW/Surge, blackmatrix7/ios_rule_script, v2fly/domain-list-community, MetaCubeX/meta-rules-dat, Shuijiao manual overrides
 
 DOMAIN,172673828273027382738738.de
@@ -39,6 +39,7 @@ DOMAIN,brindb2speed1.wireline.com.au
 DOMAIN,btestmcp.vocetelecom.vc
 DOMAIN,ca00svp-speed11.svc.tds.net
 DOMAIN,cbpuspeed.aspensmart.net
+DOMAIN,cellular-st.pttnz.com
 DOMAIN,cesu-hz.zjtelecom.com.cn
 DOMAIN,cesu-nb.zjtelecom.com.cn
 DOMAIN,ch1.chtm.hinet.net
@@ -77,6 +78,7 @@ DOMAIN,ds19.vipconnect.mx
 DOMAIN,dssd-tc.wsqm.telekom-dienste.de
 DOMAIN,dtmd-tc.wsqm.telekom-dienste.de
 DOMAIN,duncan1.cabospeed.com
+DOMAIN,dus-rtr1.guwin.us
 DOMAIN,dus.wsqm.telekom-dienste.de
 DOMAIN,edgemark-chi.cust.edgemark.io
 DOMAIN,edgemark-lax.cust.edgemark.io
@@ -86,6 +88,7 @@ DOMAIN,falcon.its.utoronto.ca
 DOMAIN,fast.blackbearfiber.com
 DOMAIN,fast.kabi.tk
 DOMAIN,fastme.ir
+DOMAIN,fetcy1.seed.net.tw
 DOMAIN,fetdl2.seed.net.tw
 DOMAIN,fetkt1.seed.net.tw
 DOMAIN,fetml1.seed.net.tw
@@ -103,6 +106,7 @@ DOMAIN,fr-1.node.delton.ovh
 DOMAIN,fra-de-008.xvperf.net
 DOMAIN,fra-eq5-tptest1.31173.se
 DOMAIN,fwnetwork.brsserver.com.br
+DOMAIN,gigagpon.giganet.com.tr
 DOMAIN,gigenet.tstt.net.tt
 DOMAIN,gisho.work
 DOMAIN,glconnect.brsserver.com.br
@@ -130,6 +134,7 @@ DOMAIN,hoyalclub.synology.me
 DOMAIN,hs13.aratwifi.com.tr
 DOMAIN,hs14.aratwifi.com.tr
 DOMAIN,hv1.juce.ca
+DOMAIN,iad-rtr1.guwin.us
 DOMAIN,ihgtelecom.brsserver.com.br
 DOMAIN,imrteixeira.brsserver.com.br
 DOMAIN,ind-nperf.verizon.net
@@ -144,6 +149,7 @@ DOMAIN,iskendurum.veganet.com.tr
 DOMAIN,istanbul.sth.tr
 DOMAIN,itanetwork.brsserver.com.br
 DOMAIN,ivry.testdebit.info
+DOMAIN,ixr01.ams.guwin.us
 DOMAIN,izmit-speed.tbtnet.com.tr
 DOMAIN,jodyspeed.hammoud.store
 DOMAIN,joplin1.cabospeed.com
@@ -200,12 +206,14 @@ DOMAIN,lifitelecom.brsserver.com.br
 DOMAIN,lille3.d2m.c2d.liveservices.fr
 DOMAIN,lnx01.smtns.net
 DOMAIN,lon-ix1-tptest1.31173.se
+DOMAIN,lon-rtr1.guwin.us
 DOMAIN,lon.as214402.net
 DOMAIN,lsdspeed01.lsdops.net
 DOMAIN,lsdspeed02.lsdops.net
 DOMAIN,lvconnect.brsserver.com.br
 DOMAIN,lyon3.d2m.c2d.liveservices.fr
 DOMAIN,marseille3.d2m.c2d.liveservices.fr
+DOMAIN,mci-rtr1.guwin.us
 DOMAIN,mct-speed.twmbroadband.com
 DOMAIN,medidor.nortelecom.com.br
 DOMAIN,melndm1speed1.wireline.com.au
@@ -473,6 +481,7 @@ DOMAIN,speed.airwavesinternet.com
 DOMAIN,speed.alliedcorporation.co.in
 DOMAIN,speed.alsalamnet.net
 DOMAIN,speed.amazonett.com.br
+DOMAIN,speed.ambalanet.com
 DOMAIN,speed.as151799.net.au
 DOMAIN,speed.as198997.net
 DOMAIN,speed.beachnet.com.br
@@ -782,6 +791,7 @@ DOMAIN,st04.mynet.it
 DOMAIN,st06.mynet.it
 DOMAIN,st1-lax.panaops.com
 DOMAIN,st1.anonet.in
+DOMAIN,st1.cfhcable.net
 DOMAIN,st1.digitalglobe.it
 DOMAIN,st1.htva.net
 DOMAIN,st1.liberty-connect.com
@@ -1134,6 +1144,7 @@ DOMAIN,w2speed.jprdigital.in
 DOMAIN,wa01svp-speed11.svc.tds.net
 DOMAIN,warp.cronon.net
 DOMAIN,warsaw.netia.pl
+DOMAIN,waw-rtr1.guwin.us
 DOMAIN,web01.onthepixel.net
 DOMAIN,wh-netspeed.nwtel.ca
 DOMAIN,whvl-ga-st.highlinefast.com

@@ -1,5 +1,5 @@
 # NAME: Crypto
-# UPDATED: 2026-11-22
+# UPDATED: 2026-12-13
 # SOURCE: SukkaW/Surge, blackmatrix7/ios_rule_script, v2fly/domain-list-community, ACL4SSR/ACL4SSR, MetaCubeX/meta-rules-dat, Shuijiao manual overrides
 
 DOMAIN,bybit-exchange.github.io
@@ -96,6 +96,9 @@ DOMAIN-SUFFIX,bybit-global.com
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.org
 DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bycbe.com
 DOMAIN-SUFFIX,bycsi.com
@@ -352,6 +355,7 @@ DOMAIN-SUFFIX,wbtc.network
 DOMAIN-SUFFIX,web3modal.org
 DOMAIN-SUFFIX,wintermute.com
 DOMAIN-SUFFIX,wisecoin.com
+DOMAIN-SUFFIX,wsot2022.com
 DOMAIN-SUFFIX,wynd.network
 DOMAIN-SUFFIX,wyndlabs.ai
 DOMAIN-SUFFIX,xhpjc6-cdn-settings.appsflyersdk.com

@@ -1,5 +1,5 @@
 # NAME: Proxy
-# UPDATED: 2026-12-10
+# UPDATED: 2026-12-13
 # SOURCE: SukkaW/Surge, blackmatrix7/ios_rule_script, v2fly/domain-list-community, ACL4SSR/ACL4SSR, MetaCubeX/meta-rules-dat, Shuijiao manual overrides
 
 DOMAIN,0x0.st
@@ -362,6 +362,7 @@ DOMAIN,attach2.mobile01.com
 DOMAIN,attachments.office.net
 DOMAIN,audio.rfa.org
 DOMAIN,aurora-customization-usw2.lithium.com
+DOMAIN,avatar.erome.com
 DOMAIN,avatar.freepik.com
 DOMAIN,avatar.stefanjudis.com
 DOMAIN,avatar.tangled.sh
@@ -1324,6 +1325,7 @@ DOMAIN,developer.apple.com
 DOMAIN,devicons.railway.com
 DOMAIN,devnull.perfops.net
 DOMAIN,dh-site.b-cdn.net
+DOMAIN,digitalassets.tesla.com
 DOMAIN,digitalhub.fifa.com
 DOMAIN,dims.apnews.com
 DOMAIN,disco-static.productessentials.app
@@ -1734,6 +1736,7 @@ DOMAIN,images.anandtech.com
 DOMAIN,images.applegamingwiki.com
 DOMAIN,images.arigatotravel.com
 DOMAIN,images.axios.com
+DOMAIN,images.barrons.com
 DOMAIN,images.bfmtv.com
 DOMAIN,images.blackmagicdesign.com
 DOMAIN,images.blockscan.com
@@ -2623,6 +2626,7 @@ DOMAIN,s3media.squarespace.com
 DOMAIN,s4.anilist.co
 DOMAIN,s4.freebeacon.com
 DOMAIN,s4.itho.me
+DOMAIN,s53.erome.com
 DOMAIN,s8.maxstream.org
 DOMAIN,safebrowsing.brave.com
 DOMAIN,safebrowsing.google.com
@@ -3259,6 +3263,7 @@ DOMAIN,time.akamai.com
 DOMAIN,time.apple.com
 DOMAIN,time.cloudflare.com
 DOMAIN,time.google.com
+DOMAIN,time.smg.gov.mo
 DOMAIN,time.windows.com
 DOMAIN,tn.tubepornclassic.com
 DOMAIN,tn.txxx.tube
@@ -3803,6 +3808,7 @@ DOMAIN-SUFFIX,alforattv.net
 DOMAIN-SUFFIX,alfredapp.com
 DOMAIN-SUFFIX,algolianet.com
 DOMAIN-SUFFIX,alhayat.com
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,aliengu.com
 DOMAIN-SUFFIX,alive.bar
 DOMAIN-SUFFIX,aljazeera.com
@@ -4474,6 +4480,8 @@ DOMAIN-SUFFIX,bwgyhw.com
 DOMAIN-SUFFIX,bwh1.net
 DOMAIN-SUFFIX,bx.tl
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.org
 DOMAIN-SUFFIX,bycsi.com
 DOMAIN-SUFFIX,bypasscensorship.org
 DOMAIN-SUFFIX,byrut.org
@@ -4924,6 +4932,7 @@ DOMAIN-SUFFIX,codepenassets.com
 DOMAIN-SUFFIX,codesandbox.io
 DOMAIN-SUFFIX,codeshare.io
 DOMAIN-SUFFIX,codeskulptor.org
+DOMAIN-SUFFIX,cohere.com
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,coinbene.com
 DOMAIN-SUFFIX,coindesk.com
@@ -8581,6 +8590,7 @@ DOMAIN-SUFFIX,oopsforum.com
 DOMAIN-SUFFIX,ooyala.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openallweb.com
 DOMAIN-SUFFIX,openbase.com
 DOMAIN-SUFFIX,opencollective.com
@@ -8712,6 +8722,7 @@ DOMAIN-SUFFIX,pawoo.net
 DOMAIN-SUFFIX,paxful.com
 DOMAIN-SUFFIX,payloadcms.app
 DOMAIN-SUFFIX,paypalobjects.com
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pbs.org
 DOMAIN-SUFFIX,pbwiki.com
 DOMAIN-SUFFIX,pbworks.com
@@ -8971,6 +8982,7 @@ DOMAIN-SUFFIX,project-syndicate.org
 DOMAIN-SUFFIX,project1content.com
 DOMAIN-SUFFIX,prometheus.io
 DOMAIN-SUFFIX,prompthero.com
+DOMAIN-SUFFIX,propertyguru.com
 DOMAIN-SUFFIX,proporn.com
 DOMAIN-SUFFIX,prosciana.com
 DOMAIN-SUFFIX,proton.me
@@ -9094,6 +9106,7 @@ DOMAIN-SUFFIX,quran.com
 DOMAIN-SUFFIX,quranexplorer.com
 DOMAIN-SUFFIX,qusi8.net
 DOMAIN-SUFFIX,qvodzy.org
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qx.net
 DOMAIN-SUFFIX,qxbbs.org
 DOMAIN-SUFFIX,qy0.ru
@@ -9390,6 +9403,7 @@ DOMAIN-SUFFIX,se
 DOMAIN-SUFFIX,seadn.io
 DOMAIN-SUFFIX,seapuff.com
 DOMAIN-SUFFIX,search.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,searchtruth.com
 DOMAIN-SUFFIX,searx.me
 DOMAIN-SUFFIX,seatguru.com
@@ -9542,6 +9556,7 @@ DOMAIN-SUFFIX,simplenote.com
 DOMAIN-SUFFIX,simpleproductivityblog.com
 DOMAIN-SUFFIX,simpleswap.io
 DOMAIN-SUFFIX,simplex.chat
+DOMAIN-SUFFIX,singaporeair.com
 DOMAIN-SUFFIX,singfortibet.com
 DOMAIN-SUFFIX,singtao.com
 DOMAIN-SUFFIX,singtaousa.com
@@ -9630,6 +9645,7 @@ DOMAIN-SUFFIX,snaptu.com
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,sndimg.com
 DOMAIN-SUFFIX,sneakme.net
+DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snowlionpub.com
 DOMAIN-SUFFIX,snzypic.com
 DOMAIN-SUFFIX,sobees.com
@@ -11192,6 +11208,7 @@ DOMAIN-SUFFIX,wsimg.com
 DOMAIN-SUFFIX,wsj.com
 DOMAIN-SUFFIX,wsj.net
 DOMAIN-SUFFIX,wsjhk.com
+DOMAIN-SUFFIX,wsot2022.com
 DOMAIN-SUFFIX,wsrv.nl
 DOMAIN-SUFFIX,wtbn.org
 DOMAIN-SUFFIX,wtfpass.com

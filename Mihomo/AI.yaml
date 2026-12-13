@@ -1,15 +1,20 @@
 # NAME: AI
-# UPDATED: 2026-12-07
+# UPDATED: 2026-12-13
 # SOURCE: SukkaW/Surge, blackmatrix7/ios_rule_script, v2fly/domain-list-community, ACL4SSR/ACL4SSR, MetaCubeX/meta-rules-dat, Shuijiao manual overrides
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,ai.zhaomi.cn
+  - DOMAIN,aicode.clients.google.com
+  - DOMAIN,aicode.clients6.google.com
+  - DOMAIN,alkalicore-pa.clients.google.com
   - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN,alkalimakersuite-pa.clients.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity-unleash.goog
   - DOMAIN,antigravity.google
   - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,antigravity.static.usercontent.goog
   - DOMAIN,api.github.com
   - DOMAIN,api.jetbrains.ai
   - DOMAIN,api.msn.com
@@ -63,14 +68,17 @@ payload:
   - DOMAIN,static.cloudflareinsights.com
   - DOMAIN,stun.cloudflare.com
   - DOMAIN,sydney.bing.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN,www.bing.com
   - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,ai.azure.com
   - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,ai.meta.com
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aicode.googleapis.com
   - DOMAIN-SUFFIX,aida.googleapis.com
+  - DOMAIN-SUFFIX,aidemos.meta.com
   - DOMAIN-SUFFIX,aiesa.ru
   - DOMAIN-SUFFIX,aiip.si
   - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
@@ -86,6 +94,7 @@ payload:
   - DOMAIN-SUFFIX,anthropic.com
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,antigravity.google.com
   - DOMAIN-SUFFIX,antspace.dev
   - DOMAIN-SUFFIX,anythingllm.com
   - DOMAIN-SUFFIX,aorizon.cn
@@ -112,6 +121,9 @@ payload:
   - DOMAIN-SUFFIX,chatglm.cn
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,chatgpt.livekit.cloud
+  - DOMAIN-SUFFIX,chatterfly.cn
+  - DOMAIN-SUFFIX,chatterfly.tencent.com
+  - DOMAIN-SUFFIX,chatterflycdn.com
   - DOMAIN-SUFFIX,chub.ai
   - DOMAIN-SUFFIX,chutes.ai
   - DOMAIN-SUFFIX,cici.com
@@ -263,6 +275,7 @@ payload:
   - DOMAIN-SUFFIX,liblib.tv
   - DOMAIN-SUFFIX,linka2a.net
   - DOMAIN-SUFFIX,liveperson.net
+  - DOMAIN-SUFFIX,llama.com
   - DOMAIN-SUFFIX,lmstudio.ai
   - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,lpsnmedia.net
@@ -344,6 +357,7 @@ payload:
   - DOMAIN-SUFFIX,qianwenai.com
   - DOMAIN-SUFFIX,qoder.com
   - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,replit.com
@@ -355,6 +369,7 @@ payload:
   - DOMAIN-SUFFIX,rwkv.cn
   - DOMAIN-SUFFIX,rwkv.com
   - DOMAIN-SUFFIX,safeskill.cn
+  - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,segment.io
   - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,shunjing.xin
@@ -388,10 +403,12 @@ payload:
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,udio.com
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,weights.com
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
   - DOMAIN-SUFFIX,workbuddy.cn
+  - DOMAIN-SUFFIX,workbuddy.host
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,xiaoaiassist.com
   - DOMAIN-SUFFIX,xiaomimimo.com

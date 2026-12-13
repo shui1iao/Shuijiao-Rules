@@ -1,5 +1,5 @@
 # NAME: Apple
-# UPDATED: 2026-09-12
+# UPDATED: 2026-12-13
 # SOURCE: SukkaW/Surge, blackmatrix7/ios_rule_script, v2fly/domain-list-community, ACL4SSR/ACL4SSR, MetaCubeX/meta-rules-dat, Shuijiao manual overrides
 payload:
   - DOMAIN,aod-ssl.itunes.apple.com
@@ -106,6 +106,7 @@ payload:
   - DOMAIN-SUFFIX,ibooksauthor.com
   - DOMAIN-SUFFIX,icloud-content.com
   - DOMAIN-SUFFIX,icloud.com
+  - DOMAIN-SUFFIX,icloud.com.edgekey.net
   - DOMAIN-SUFFIX,imovie.eu
   - DOMAIN-SUFFIX,imoviegallery.com
   - DOMAIN-SUFFIX,imoviestage.com
