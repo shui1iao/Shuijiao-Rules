@@ -33,9 +33,9 @@ Personal Surge / Mihomo routing rules for Shuijiao. The repository intentionally
 | `Game` | `770` | `Surge/Game.list` | `Mihomo/Game.yaml` |
 | `Pay` | `495` | `Surge/Pay.list` | `Mihomo/Pay.yaml` |
 | `PayPal` | `252` | `Surge/PayPal.list` | `Mihomo/PayPal.yaml` |
-| `Emby` | `4` | `Surge/Emby.list` | `Mihomo/Emby.yaml` |
+| `Emby` | `5` | `Surge/Emby.list` | `Mihomo/Emby.yaml` |
 
-`Emby` is an optional standalone manual ruleset: keyword `longemby` and domain suffixes `lite.cn2gias.uk`, `dragonli.misaka.be`, and `guanlan.org`. Place it before generic rules when used; do not automatically expand it to other Emby sites.
+`Emby` is an optional standalone manual ruleset: exact domain `eb.siaoz.si`, keyword `longemby`, and domain suffixes `lite.cn2gias.uk`, `dragonli.misaka.be`, and `guanlan.org`. Place it before generic rules when used; do not automatically expand it to other Emby sites.
 
 `ccb233.cn` is a manual Proxy exception. Since `China` contains `DOMAIN-SUFFIX,cn`, add `DOMAIN-SUFFIX,ccb233.cn,Proxy` before `China` when using the default order; otherwise it matches DIRECT first. Do not move the entire Proxy ruleset ahead of China.
 

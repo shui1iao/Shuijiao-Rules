@@ -35,7 +35,7 @@
 | `Game` | `770` | `Surge/Game.list` | `Mihomo/Game.yaml` |
 | `Pay` | `495` | `Surge/Pay.list` | `Mihomo/Pay.yaml` |
 | `PayPal` | `252` | `Surge/PayPal.list` | `Mihomo/PayPal.yaml` |
-| `Emby` | `4` | `Surge/Emby.list` | `Mihomo/Emby.yaml` |
+| `Emby` | `5` | `Surge/Emby.list` | `Mihomo/Emby.yaml` |
 
 ## 分类说明
 
@@ -58,7 +58,7 @@
 - `Pay`：备用传统支付规则，覆盖 PayPal、Stripe、Wise、Revolut、Visa、Mastercard、American Express、Payoneer、Airwallex 等。
 - `PayPal`：独立 PayPal 生态规则，覆盖 PayPal 主站与静态资源（`paypalobjects.com`）、PayPal.me、Braintree（含 `braintree-api.com`）、Venmo、Xoom、Hyperwallet（`hyperwallet.com`、`paylution.com`）、Honey（`joinhoney.com`）、Chargehound 等，方便为 PayPal 单独指定节点，不混入其他支付平台。
 
-- `Emby`：独立的自用 Emby 规则集，仅包含人工指定的 `longemby` 关键词及 `lite.cn2gias.uk`、`dragonli.misaka.be`、`guanlan.org` 域名后缀；按需引用并放在通用规则之前，不自动扩充其他 Emby 站点。
+- `Emby`：独立的自用 Emby 规则集，仅包含人工指定的精确域名 `eb.siaoz.si`、`longemby` 关键词及 `lite.cn2gias.uk`、`dragonli.misaka.be`、`guanlan.org` 域名后缀；按需引用并放在通用规则之前，不自动扩充其他 Emby 站点。
 - `Proxy` 中的 `ccb233.cn` 是人工代理例外：当前 `China` 包含 `DOMAIN-SUFFIX,cn`，使用默认顺序时须在 `China` 前额外添加 `DOMAIN-SUFFIX,ccb233.cn,Proxy`，否则会先命中直连。无需将整个 `Proxy` 前移。
 
 ## 推荐优先级
