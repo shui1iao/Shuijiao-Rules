@@ -1,5 +1,5 @@
 # NAME: China
-# UPDATED: 2026-12-13
+# UPDATED: 2026-12-20
 # SOURCE: SukkaW/Surge, blackmatrix7/ios_rule_script, v2fly/domain-list-community, ACL4SSR/ACL4SSR, MetaCubeX/meta-rules-dat, Shuijiao manual overrides
 
 DOMAIN,analytics.strava.com
@@ -522,6 +522,7 @@ DOMAIN-SUFFIX,appeeres.com
 DOMAIN-SUFFIX,appinn.com
 DOMAIN-SUFFIX,applysquare.com
 DOMAIN-SUFFIX,applysquare.net
+DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,appshike.com
 DOMAIN-SUFFIX,appsimg.com
 DOMAIN-SUFFIX,appvipshop.com
@@ -1494,6 +1495,8 @@ DOMAIN-SUFFIX,finzfin.com
 DOMAIN-SUFFIX,fir.im
 DOMAIN-SUFFIX,fixdown.com
 DOMAIN-SUFFIX,fjhps.com
+DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,fliggy.com
 DOMAIN-SUFFIX,fliggy.hk
 DOMAIN-SUFFIX,flxdns.com
@@ -2619,6 +2622,7 @@ DOMAIN-SUFFIX,mnc007.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mndqlib.net
+DOMAIN-SUFFIX,moark.com
 DOMAIN-SUFFIX,mob.com
 DOMAIN-SUFFIX,mobike.com
 DOMAIN-SUFFIX,mobmore.com
@@ -3283,6 +3287,7 @@ DOMAIN-SUFFIX,t.tt
 DOMAIN-SUFFIX,t00ls.cc
 DOMAIN-SUFFIX,t00ls.net
 DOMAIN-SUFFIX,t1y5.com
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,taihe.com
 DOMAIN-SUFFIX,taihuoniao.com
 DOMAIN-SUFFIX,taikang.com

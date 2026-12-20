@@ -1,5 +1,5 @@
 # NAME: Proxy
-# UPDATED: 2026-12-13
+# UPDATED: 2026-12-20
 # SOURCE: SukkaW/Surge, blackmatrix7/ios_rule_script, v2fly/domain-list-community, ACL4SSR/ACL4SSR, MetaCubeX/meta-rules-dat, Shuijiao manual overrides
 payload:
   - DOMAIN,0x0.st
@@ -3804,6 +3804,7 @@ payload:
   - DOMAIN-SUFFIX,alasbarricadas.org
   - DOMAIN-SUFFIX,alexdav.id
   - DOMAIN-SUFFIX,alexlur.org
+  - DOMAIN-SUFFIX,alfabank.sale
   - DOMAIN-SUFFIX,alforattv.net
   - DOMAIN-SUFFIX,alfredapp.com
   - DOMAIN-SUFFIX,algolianet.com
@@ -6477,6 +6478,7 @@ payload:
   - DOMAIN-SUFFIX,gooogle.com
   - DOMAIN-SUFFIX,gopetition.com
   - DOMAIN-SUFFIX,goproxing.net
+  - DOMAIN-SUFFIX,goqsystem.com
   - DOMAIN-SUFFIX,goreforum.com
   - DOMAIN-SUFFIX,goregrish.com
   - DOMAIN-SUFFIX,gosetsuden.jp
@@ -7711,6 +7713,9 @@ payload:
   - DOMAIN-SUFFIX,lookup.dnsprivacy.co.uk
   - DOMAIN-SUFFIX,lorenzetti.com.br
   - DOMAIN-SUFFIX,lotsawahouse.org
+  - DOMAIN-SUFFIX,lovable.app
+  - DOMAIN-SUFFIX,lovable.dev
+  - DOMAIN-SUFFIX,lovableproject.com
   - DOMAIN-SUFFIX,lovetvshow.com
   - DOMAIN-SUFFIX,lowendbox.com
   - DOMAIN-SUFFIX,lowescdn.com
@@ -8590,6 +8595,7 @@ payload:
   - DOMAIN-SUFFIX,ooyala.com
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openallweb.com
   - DOMAIN-SUFFIX,openbase.com
@@ -9472,6 +9478,7 @@ payload:
   - DOMAIN-SUFFIX,sgwritings.com
   - DOMAIN-SUFFIX,sgzhan.com
   - DOMAIN-SUFFIX,sh
+  - DOMAIN-SUFFIX,shadcn.com
   - DOMAIN-SUFFIX,shadeyouvpn.com
   - DOMAIN-SUFFIX,shadow.ma
   - DOMAIN-SUFFIX,shadowsky.xyz
@@ -10310,6 +10317,7 @@ payload:
   - DOMAIN-SUFFIX,time.com
   - DOMAIN-SUFFIX,timeinc.net
   - DOMAIN-SUFFIX,timesnownews.com
+  - DOMAIN-SUFFIX,timeweb.org
   - DOMAIN-SUFFIX,timeweb.tech
   - DOMAIN-SUFFIX,timewebcloud.kz
   - DOMAIN-SUFFIX,timsah.com
@@ -10494,6 +10502,7 @@ payload:
   - DOMAIN-SUFFIX,turbobit.net
   - DOMAIN-SUFFIX,turbohide.com
   - DOMAIN-SUFFIX,turboimg.net
+  - DOMAIN-SUFFIX,turborepo.dev
   - DOMAIN-SUFFIX,turkistantimes.com
   - DOMAIN-SUFFIX,tushycash.com
   - DOMAIN-SUFFIX,tutanota.com
@@ -10518,6 +10527,7 @@ payload:
   - DOMAIN-SUFFIX,twavi.com
   - DOMAIN-SUFFIX,twbbs.org
   - DOMAIN-SUFFIX,twblogger.com
+  - DOMAIN-SUFFIX,twc1.net
   - DOMAIN-SUFFIX,twdvd.com
   - DOMAIN-SUFFIX,tweepguide.com
   - DOMAIN-SUFFIX,tweeplike.me
@@ -10755,6 +10765,9 @@ payload:
   - DOMAIN-SUFFIX,v.gd
   - DOMAIN-SUFFIX,v.recipes
   - DOMAIN-SUFFIX,v.roucdn
+  - DOMAIN-SUFFIX,v0.app
+  - DOMAIN-SUFFIX,v0.com
+  - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,v2.help
   - DOMAIN-SUFFIX,v2ex.co
   - DOMAIN-SUFFIX,v2ex.com
@@ -10790,6 +10803,7 @@ payload:
   - DOMAIN-SUFFIX,venturebeat.com
   - DOMAIN-SUFFIX,ventureswell.com
   - DOMAIN-SUFFIX,veoh.com
+  - DOMAIN-SUFFIX,vercel-storage.com
   - DOMAIN-SUFFIX,vercel.app
   - DOMAIN-SUFFIX,vercel.com
   - DOMAIN-SUFFIX,vercel.dev

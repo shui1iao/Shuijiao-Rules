@@ -1,9 +1,10 @@
 # NAME: Streaming
-# UPDATED: 2026-11-15
+# UPDATED: 2026-12-20
 # SOURCE: SukkaW/Surge, blackmatrix7/ios_rule_script, v2fly/domain-list-community, ACL4SSR/ACL4SSR, MetaCubeX/meta-rules-dat, Shuijiao manual overrides
 payload:
   - DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
   - DOMAIN,abematv.akamaized.net
+  - DOMAIN,amp-api-edge.media.apple.com
   - DOMAIN,aod-ssl.itunes.apple.com
   - DOMAIN,aod.itunes.apple.com
   - DOMAIN,apm-misaka.biliapi.net

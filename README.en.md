@@ -9,7 +9,7 @@ Personal Surge / Mihomo routing rules for Shuijiao. The repository intentionally
 - Same content: files with the same name share the same normalized rules; only the wrapper format differs
 - CDN is merged into `Proxy`
 - MTProto DC mapping: `Surge/mtproto-dc-config.json` is regenerated daily with Surge's official generator
-- Updated: `2026-12-13`
+- Updated: `2026-12-20`
 
 ## Rule files
 
@@ -18,18 +18,18 @@ Personal Surge / Mihomo routing rules for Shuijiao. The repository intentionally
 | `Telegram` | `49` | `Surge/Telegram.list` | `Mihomo/Telegram.yaml` |
 | `GitHub` | `62` | `Surge/GitHub.list` | `Mihomo/GitHub.yaml` |
 | `AWS` | `245` | `Surge/AWS.list` | `Mihomo/AWS.yaml` |
-| `AI` | `463` | `Surge/AI.list` | `Mihomo/AI.yaml` |
-| `Speedtest` | `1439` | `Surge/Speedtest.list` | `Mihomo/Speedtest.yaml` |
+| `AI` | `474` | `Surge/AI.list` | `Mihomo/AI.yaml` |
+| `Speedtest` | `1440` | `Surge/Speedtest.list` | `Mihomo/Speedtest.yaml` |
 | `Crypto` | `373` | `Surge/Crypto.list` | `Mihomo/Crypto.yaml` |
-| `Google` | `955` | `Surge/Google.list` | `Mihomo/Google.yaml` |
+| `Google` | `957` | `Surge/Google.list` | `Mihomo/Google.yaml` |
 | `Apple` | `188` | `Surge/Apple.list` | `Mihomo/Apple.yaml` |
 | `AppleCN` | `8` | `Surge/AppleCN.list` | `Mihomo/AppleCN.yaml` |
-| `Proxy` | `12766` | `Surge/Proxy.list` | `Mihomo/Proxy.yaml` |
-| `China` | `8108` | `Surge/China.list` | `Mihomo/China.yaml` |
+| `Proxy` | `12780` | `Surge/Proxy.list` | `Mihomo/Proxy.yaml` |
+| `China` | `8113` | `Surge/China.list` | `Mihomo/China.yaml` |
 | `Douyin` | `77` | `Surge/Douyin.list` | `Mihomo/Douyin.yaml` |
 | `LAN` | `174` | `Surge/LAN.list` | `Mihomo/LAN.yaml` |
 | `Ads` | `997` | `Surge/Ads.list` | `Mihomo/Ads.yaml` |
-| `Streaming` | `1944` | `Surge/Streaming.list` | `Mihomo/Streaming.yaml` |
+| `Streaming` | `1945` | `Surge/Streaming.list` | `Mihomo/Streaming.yaml` |
 | `Game` | `770` | `Surge/Game.list` | `Mihomo/Game.yaml` |
 | `Pay` | `495` | `Surge/Pay.list` | `Mihomo/Pay.yaml` |
 | `PayPal` | `252` | `Surge/PayPal.list` | `Mihomo/PayPal.yaml` |
@@ -84,6 +84,7 @@ This file maps Telegram DC IDs to current production endpoints; it does not repl
 ## Multi-source maintenance and validation
 
 - Check all 19 categories on each refresh. Preserve the date of a file whose effective rule content is unchanged.
+- Weekly maintenance on 2026-12-20: `Proxy` +14 (overseas developer, banking and cloud services), `AI` +11 (Lovable, v0, Tabbit, Miaoda and others), `China` +5 (Flashcat, Gitee and domestic AI services), `Google` +2 (YouTube and DoubleClick Japan), `Speedtest` +1 (exact node), optional `Streaming` +1 (exact Apple Music API host). No removals. The other 13 sets keep their content and dates. Both `Emby` formats match the five current manual rules in order. The OpenAI voice IP group remains pending separate review. No direct conflicts, Vercel analytics domains or unsupported aggregate additions.
 - Weekly maintenance on 2026-12-13: `China` +84 (transit, payments, education and appliances), `AI` +17 (including five exact AI Studio / Gemini Code Assist hosts), `Proxy` +17 (overseas services and CDN), `Speedtest` +11 (exact nodes), `Crypto` +4 (Bybit), `Apple` +1 (iCloud CDN, international only), `Ads` -1 (AWAvenue removed a Douyin image false positive, `p3-tt.byteimg.com`). The other 12 sets keep their content and dates, including all four manual `Emby` rules. The full OpenAI voice IP group remains pending separate review (859 addresses, +836/-2 vs baseline). No telemetry, direct conflicts or uncorroborated aggregate entries added.
 - Weekly maintenance on 2026-11-29: `Proxy` +14 (2 Sukka CDN hosts, 3 corroborated GFWList domains, `soundcloud.cloud`, and 8 verified overseas dev/CDN/game-voice and Russian telecom cloud domains from v2fly), `China` +11 (5 v2fly mainland Wahlap and iCC Grow domains, plus 6 Focus Technology/Made-in-China and Tencent GCloud domains corroborated by ACL4SSR and v2fly), `Speedtest` +3 (exact Sukka test nodes), and `AI` +2 (Google Gemma `gemma.ai` and DevMachine `devmachine.ai`); no removals, and the other 14 categories (including `Ads`, whose upstream `#221` change only added `no-resolve` already normalized here) retain their content and dates. Continue holding the OpenAI `chatgpt-voice.json` / Sukka `ai.conf` IP burst (now 444 `/32` endpoints, +421/-2 vs baseline) intact for human review without truncation; suppress redundant `debian.map.fastlydns.net`, `.ru`/`.gg` and 12 keyword-covered speedtest nodes, and exclude 3 new `AmazonIp.list` cloud CIDRs per AWS domain-only policy.
 - Weekly maintenance on 2026-11-22: `China` +31 (verified v2fly mainland Ping An/YiQianBao, Changyou, 58/Anjuke, Hypergryph CN `@-!cn`, BaishanCloud, Fazhi, FAW-VW, and Lenovo domains), `Proxy` +27 (4 Sukka CDN domains, 16 corroborated GFW media/service domains, `yandex-bank.net`, and 6 verified overseas dev/AI/game domains from v2fly), `Ads` +14 (exact AWAvenue sync), `Speedtest` +5 (exact Sukka test nodes), `AI` +3 (`cloud.zed.dev`, Gemini Code Assist `daily-cloudcode-pa.sandbox.googleapis.com`, `elevenlabsusercontent.com`), and `Crypto` +1 (`debot.ai`); no removals, and the other 12 categories retain their content and dates. Continue holding the OpenAI `chatgpt-voice.json` / Sukka `ai.conf` IP burst (now 411 `/32` endpoints, +388/-2 vs baseline) intact for human review without truncation; exclude `DOMAIN-KEYWORD,antigravity`, `builds.dotnet.microsoft.com` (China `microsoft` keyword conflict), brand gTLDs `hkt`/`pccw`, `universalbeijingresort.com`, bulk NBCUniversal corporate sub-sites, and uncorroborated ACL4SSR-only aggregate additions.

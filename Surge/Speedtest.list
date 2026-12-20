@@ -1,5 +1,5 @@
 # NAME: Speedtest
-# UPDATED: 2026-12-13
+# UPDATED: 2026-12-20
 # SOURCE: SukkaW/Surge, blackmatrix7/ios_rule_script, v2fly/domain-list-community, MetaCubeX/meta-rules-dat, Shuijiao manual overrides
 
 DOMAIN,172673828273027382738738.de
@@ -660,6 +660,7 @@ DOMAIN,speedminas.wifiguay.es
 DOMAIN,speedmum.n-tel.in
 DOMAIN,speednet-atn.brsserver.com.br
 DOMAIN,speednet.brsserver.com.br
+DOMAIN,speednetbc.brsserver.com.br
 DOMAIN,speednld.phoenixnap.com
 DOMAIN,speedperf.axione.fr
 DOMAIN,speedpilas.liberatel.es
