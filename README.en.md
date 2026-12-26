@@ -9,7 +9,7 @@ Personal Surge / Mihomo routing rules for Shuijiao. The repository intentionally
 - Same content: files with the same name share the same normalized rules; only the wrapper format differs
 - CDN is merged into `Proxy`
 - MTProto DC mapping: `Surge/mtproto-dc-config.json` is regenerated daily with Surge's official generator
-- Updated: `2026-12-20`
+- Updated: `2026-12-27`
 
 ## Rule files
 
@@ -18,19 +18,19 @@ Personal Surge / Mihomo routing rules for Shuijiao. The repository intentionally
 | `Telegram` | `49` | `Surge/Telegram.list` | `Mihomo/Telegram.yaml` |
 | `GitHub` | `62` | `Surge/GitHub.list` | `Mihomo/GitHub.yaml` |
 | `AWS` | `245` | `Surge/AWS.list` | `Mihomo/AWS.yaml` |
-| `AI` | `474` | `Surge/AI.list` | `Mihomo/AI.yaml` |
-| `Speedtest` | `1440` | `Surge/Speedtest.list` | `Mihomo/Speedtest.yaml` |
+| `AI` | `487` | `Surge/AI.list` | `Mihomo/AI.yaml` |
+| `Speedtest` | `1446` | `Surge/Speedtest.list` | `Mihomo/Speedtest.yaml` |
 | `Crypto` | `373` | `Surge/Crypto.list` | `Mihomo/Crypto.yaml` |
-| `Google` | `957` | `Surge/Google.list` | `Mihomo/Google.yaml` |
+| `Google` | `958` | `Surge/Google.list` | `Mihomo/Google.yaml` |
 | `Apple` | `188` | `Surge/Apple.list` | `Mihomo/Apple.yaml` |
 | `AppleCN` | `8` | `Surge/AppleCN.list` | `Mihomo/AppleCN.yaml` |
-| `Proxy` | `12780` | `Surge/Proxy.list` | `Mihomo/Proxy.yaml` |
-| `China` | `9256` | `Surge/China.list` | `Mihomo/China.yaml` |
+| `Proxy` | `12816` | `Surge/Proxy.list` | `Mihomo/Proxy.yaml` |
+| `China` | `9261` | `Surge/China.list` | `Mihomo/China.yaml` |
 | `Douyin` | `77` | `Surge/Douyin.list` | `Mihomo/Douyin.yaml` |
 | `LAN` | `174` | `Surge/LAN.list` | `Mihomo/LAN.yaml` |
-| `Ads` | `997` | `Surge/Ads.list` | `Mihomo/Ads.yaml` |
+| `Ads` | `1013` | `Surge/Ads.list` | `Mihomo/Ads.yaml` |
 | `Streaming` | `1945` | `Surge/Streaming.list` | `Mihomo/Streaming.yaml` |
-| `Game` | `770` | `Surge/Game.list` | `Mihomo/Game.yaml` |
+| `Game` | `792` | `Surge/Game.list` | `Mihomo/Game.yaml` |
 | `Pay` | `495` | `Surge/Pay.list` | `Mihomo/Pay.yaml` |
 | `PayPal` | `252` | `Surge/PayPal.list` | `Mihomo/PayPal.yaml` |
 | `Emby` | `5` | `Surge/Emby.list` | `Mihomo/Emby.yaml` |
@@ -84,6 +84,7 @@ This file maps Telegram DC IDs to current production endpoints; it does not repl
 ## Multi-source maintenance and validation
 
 - Check all 19 categories on each refresh. Preserve the date of a file whose effective rule content is unchanged.
+- Weekly maintenance on 2026-12-27: `Proxy` +36 (overseas services, Riot and CDNs), optional `Game` +22 (Riot games, esports and patching), `Ads` +16 (AWAvenue sync), `AI` +13 (including four AI Studio rules), `Speedtest` +6 (exact nodes), `China` +5 (Geetest, StepFun, Unisound and AcFun), `Google` +1 (`ai.dev` fallback). No removals. The other 12 sets retain their content and dates. Both `Emby` formats match the manual list in order. No bulk Meta CN import or Vercel analytics. The OpenAI voice IP group remains pending separate review.
 - Targeted update on 2026-12-25: `China` +1143 domain suffixes for Longfor, Douyin shopping and payments, WeChat mini programs, JD, Pinduoduo, Xiaohongshu, logistics, travel, education, media and other mainland services. All existing rules, IP `no-resolve` options and other sets are unchanged.
 - Weekly maintenance on 2026-12-20: `Proxy` +14 (overseas developer, banking and cloud services), `AI` +11 (Lovable, v0, Tabbit, Miaoda and others), `China` +5 (Flashcat, Gitee and domestic AI services), `Google` +2 (YouTube and DoubleClick Japan), `Speedtest` +1 (exact node), optional `Streaming` +1 (exact Apple Music API host). No removals. The other 13 sets keep their content and dates. Both `Emby` formats match the five current manual rules in order. The OpenAI voice IP group remains pending separate review. No direct conflicts, Vercel analytics domains or unsupported aggregate additions.
 - Weekly maintenance on 2026-12-13: `China` +84 (transit, payments, education and appliances), `AI` +17 (including five exact AI Studio / Gemini Code Assist hosts), `Proxy` +17 (overseas services and CDN), `Speedtest` +11 (exact nodes), `Crypto` +4 (Bybit), `Apple` +1 (iCloud CDN, international only), `Ads` -1 (AWAvenue removed a Douyin image false positive, `p3-tt.byteimg.com`). The other 12 sets keep their content and dates, including all four manual `Emby` rules. The full OpenAI voice IP group remains pending separate review (859 addresses, +836/-2 vs baseline). No telemetry, direct conflicts or uncorroborated aggregate entries added.

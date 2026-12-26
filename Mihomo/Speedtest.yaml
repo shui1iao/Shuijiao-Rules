@@ -1,5 +1,5 @@
 # NAME: Speedtest
-# UPDATED: 2026-12-20
+# UPDATED: 2026-12-27
 # SOURCE: SukkaW/Surge, blackmatrix7/ios_rule_script, v2fly/domain-list-community, MetaCubeX/meta-rules-dat, Shuijiao manual overrides
 payload:
   - DOMAIN,172673828273027382738738.de
@@ -271,6 +271,8 @@ payload:
   - DOMAIN,one.speed.c4g7.com
   - DOMAIN,open.cachefly.net
   - DOMAIN,orl-vm-pro-app-ookl-01.smartcitytelecom.com
+  - DOMAIN,ospeed1.cruzio.com
+  - DOMAIN,ost-c1-h1.fmt.prodinfra.com
   - DOMAIN,owst.gilat.net
   - DOMAIN,pauseq4vost1.datamossa.cloud
   - DOMAIN,perf-01.ixn.as42689.net
@@ -692,6 +694,7 @@ payload:
   - DOMAIN,spt-noc.umal-nds.com
   - DOMAIN,spt-nyc.as13786.net
   - DOMAIN,spt-sjo1.edgeuno.com
+  - DOMAIN,spt.ipnetbroadband.com
   - DOMAIN,spt.valexcloud.com
   - DOMAIN,spt1.seed.net.tw
   - DOMAIN,spt2.valexcloud.com
@@ -916,6 +919,7 @@ payload:
   - DOMAIN,stosat-pima-01.sys.comcast.net
   - DOMAIN,stosat-plfi-08p.sys.comcast.net
   - DOMAIN,stosat-rvlt-01.sys.comcast.net
+  - DOMAIN,stosat-scla-01.sys.comcast.net
   - DOMAIN,stosat-smil-01.sys.comcast.net
   - DOMAIN,stosat-tall-01.sys.comcast.net
   - DOMAIN,stoshawa.netcrawler.ca
@@ -989,6 +993,7 @@ payload:
   - DOMAIN,test.intred.it
   - DOMAIN,test.logae.net.br
   - DOMAIN,test.mycloudvps.net
+  - DOMAIN,test.nextlevel.net
   - DOMAIN,test.rconnects.com
   - DOMAIN,test.rnfibra.com.br
   - DOMAIN,test.royalgirl.de
@@ -1091,6 +1096,7 @@ payload:
   - DOMAIN,velocidade.csrnetwork.com.br
   - DOMAIN,velocidade.danieltechpro.com
   - DOMAIN,velocidade.exytelecom.com.br
+  - DOMAIN,velocidade.futuredigital.net.br
   - DOMAIN,velocidade.gcnetprovedor.com.br
   - DOMAIN,velocidade.giga7telecom.com.br
   - DOMAIN,velocidade.gtmtelecom.com.br
