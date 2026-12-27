@@ -20,7 +20,7 @@
 | `Telegram` | `49` | `Surge/Telegram.list` | `Mihomo/Telegram.yaml` |
 | `GitHub` | `62` | `Surge/GitHub.list` | `Mihomo/GitHub.yaml` |
 | `AWS` | `245` | `Surge/AWS.list` | `Mihomo/AWS.yaml` |
-| `AI` | `487` | `Surge/AI.list` | `Mihomo/AI.yaml` |
+| `AI` | `1321` | `Surge/AI.list` | `Mihomo/AI.yaml` |
 | `Speedtest` | `1446` | `Surge/Speedtest.list` | `Mihomo/Speedtest.yaml` |
 | `Crypto` | `373` | `Surge/Crypto.list` | `Mihomo/Crypto.yaml` |
 | `Google` | `958` | `Surge/Google.list` | `Mihomo/Google.yaml` |
@@ -145,7 +145,8 @@ rules:
 ## 多源维护与校验
 
 - 每次逐项检查全部 19 个规则集；无有效差异的文件保留原日期，不为凑更新而改动。
-- 2026-12-27 周维护：`Proxy` +36（海外服务、Riot 与 CDN），备用 `Game` +22（Riot 游戏、赛事与补丁），`Ads` +16（同步 AWAvenue），`AI` +13（含 4 条 AI Studio 规则），`Speedtest` +6（精确节点），`China` +5（极验、阶跃星辰、云知声与 AcFun），`Google` +1（`ai.dev` 兜底）。无删除，其余 12 类内容与日期不变。`Emby` 双格式与人工清单逐条同序。未整表导入 Meta CN，未加入 Vercel 分析域名；OpenAI 语音 IP 仍整组待审。
+- 2026-12-27 AI 专项调整：按 [OpenAI 语音清单](https://openai.com/chatgpt-voice.json) 补齐 836 个精确 `/32` 地址，覆盖清单全部 859 个地址，保留原有 25 个精确地址和 Anthropic AS399358。移除 DigitalOcean AS14061、Vultr AS20473，避免整网分流。IP 规则均带 `no-resolve`，不区分端口。后续每周核对官方清单。
+- 2026-12-27 周维护：`Proxy` +36（海外服务、Riot 与 CDN），备用 `Game` +22（Riot 游戏、赛事与补丁），`Ads` +16（同步 AWAvenue），`AI` +13（含 4 条 AI Studio 规则），`Speedtest` +6（精确节点），`China` +5（极验、阶跃星辰、云知声与 AcFun），`Google` +1（`ai.dev` 兜底）。无删除，其余 12 类内容与日期不变。`Emby` 双格式与人工清单逐条同序。未整表导入 Meta CN，未加入 Vercel 分析域名；OpenAI 语音 IP 在该轮周维护中暂缓，后经同日专项审核纳入。
 - 2026-12-25 定向补全：`China` +1143 条域名后缀（龙湖、抖音电商与支付、微信小程序、京东、拼多多、小红书、快递、出行、教育与媒体等）。保留原规则与 IP 段的 `no-resolve`，未改其他分类。
 - 2026-12-20 周维护：`Proxy` +14（海外开发、金融与云服务等），`AI` +11（Lovable、v0、Tabbit、秒哒等），`China` +5（快猫星云、Gitee 与国内 AI 服务），`Google` +2（YouTube 与日本 DoubleClick），`Speedtest` +1（精确节点），备用 `Streaming` +1（Apple Music API 精确域名）。无删除，其余 13 类保留原内容和日期。`Emby` 按最新人工清单逐条核对，双格式 5 条同序。OpenAI 语音 IP 仍整组待审；未引入直连冲突、Vercel 分析域名或缺乏佐证的汇总项。
 - 2026-12-13 周维护：`China` +84（轨道交通、支付、教育、家电等），`AI` +17（含 5 个 AI Studio / Gemini Code Assist 精确端点），`Proxy` +17（海外服务与 CDN），`Speedtest` +11（精确节点），`Crypto` +4（Bybit），`Apple` +1（iCloud CDN，仅国际规则），`Ads` -1（AWAvenue 撤销误拦抖音图片的 `p3-tt.byteimg.com`）。其余 12 类保留原内容和日期，含人工核对的 `Emby` 4 条。OpenAI 语音 IP 仍整组待审（859 个地址，相对基线 +836/-2）；不引入遥测、直连冲突或未经佐证的汇总项。

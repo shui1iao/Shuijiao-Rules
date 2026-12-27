@@ -12,7 +12,7 @@
   "lineage_note": "MetaCubeX and ACL may derive individual rules from other listed sources; shared ancestry is not independent proof. A reference does not imply automatic union.",
   "policy": {
     "Emby": "User-requested standalone manual ruleset (updated 2026-12-14): DOMAIN,eb.siaoz.si, DOMAIN-KEYWORD,longemby and suffixes lite.cn2gias.uk, dragonli.misaka.be, guanlan.org. Preserve these entries; do not automatically expand to other Emby sites.",
-    "AI": "Include Gemini/Bard/AI Studio/Gemini API/Code Assist and dedicated Workspace Gemini endpoints per user decision 2026-11-03, superseding the previous exclusion. Keep oaistatsig.com and other existing AI products. Do not add shared apis.google.com, blanket Google suffixes or broad Gemini keywords; unrelated homonyms keep their existing categories. Per user request 2026-12-07, AI also carries DOMAIN,stun.cloudflare.com, DOMAIN-SUFFIX,hcaptcha.com and the aiip.si Claude exit checker (DOMAIN-SUFFIX,aiip.si) so WebRTC STUN and hCaptcha used around Claude share the AI exit; keep them even if upstream AI sources omit them.",
+    "AI": "Include Gemini/Bard/AI Studio/Gemini API/Code Assist and dedicated Workspace Gemini endpoints per user decision 2026-11-03, superseding the previous exclusion. Keep oaistatsig.com and other existing AI products. Do not add shared apis.google.com, blanket Google suffixes or broad Gemini keywords; unrelated homonyms keep their existing categories. Per user request 2026-12-07, AI also carries DOMAIN,stun.cloudflare.com, DOMAIN-SUFFIX,hcaptcha.com and the aiip.si Claude exit checker (DOMAIN-SUFFIX,aiip.si) so WebRTC STUN and hCaptcha used around Claude share the AI exit; keep them even if upstream AI sources omit them. As of 2026-12-27, check OpenAI chatgpt-voice.json weekly against exact IPv4 /32 entries with no-resolve. Record additions and withdrawals separately; keep the original 25 exact addresses and review withdrawals before deletion. Sukka derives from this feed, not independent evidence. Never reintroduce DigitalOcean AS14061 or Vultr AS20473 into AI, or widen voice hosts to cloud ranges or AS8075. Preserve Anthropic AS399358. Existing unattended review thresholds still apply.",
     "AWS": "AWS and Amazon ecosystem domains/services, including shopping and Prime Video. No consumer-product exclusion. Retain original domain category scope; do not automatically import cloud-tenant CIDR catalogs.",
     "AppleCN": "No iCloud; keep existing minimal China Apple direct scope.",
     "Ads": "Exact sole-source AWAvenue RULE-SET content, including upstream removals.",
@@ -3211,7 +3211,7 @@
         "ff7a4d400aca1340"
       ],
       "selection": "Dedicated AI products including Gemini/Bard, AI Studio, Gemini API, Code Assist and Workspace Gemini endpoints, plus existing Freebuff/Codebuff, Flow and NotebookLM. Preserve baseline manual entries and suppress only new redundant rules. See gemini_update for the targeted 2026-11-03 policy change; the checked_date and weekly delta below still refer to the last full weekly review.",
-      "rule_count": 487,
+      "rule_count": 1321,
       "gemini_update": {
         "date": "2026-11-03",
         "scope": "Gemini-only addition requested by the user; not a full weekly source refresh. Supersedes historical Gemini exclusions elsewhere in this manifest.",
@@ -3264,8 +3264,7 @@
       "checked_date": "2026-12-27",
       "checked_source_count": 57,
       "excluded_candidates": [
-        "Keep all existing rules including yiyan.baidu.com. Eight narrowed Google hosts and Sukka geminiweb-pa are covered; do not widen regexes or import unrelated Labs services.",
-        "The previously deferred OpenAI voice IP group is unchanged: 859 addresses, 853 equivalent Sukka CIDRs (+836/-2 vs 25 baseline IPs). Keep together for separate review."
+        "Keep all existing rules including yiyan.baidu.com. Eight narrowed Google hosts and Sukka geminiweb-pa are covered; do not widen regexes or import unrelated Labs services."
       ],
       "manual_update_20261207": {
         "date": "2026-12-07",
@@ -3279,6 +3278,30 @@
         "removed": [],
         "published": true,
         "note": "hcaptcha.com remains in Proxy as well; AI is matched first in the recommended order."
+      },
+      "manual_update_20261227": {
+        "date": "2026-12-27",
+        "baseline": "5d476efc12f11c8827f429a2a5efd5b8f4ecdf97",
+        "scope": "Targeted manual AI update after the weekly run. Supersedes the earlier voice deferral. Weekly deltas describe the preceding full review.",
+        "before": 487,
+        "added": 836,
+        "removed": 2,
+        "after": 1321,
+        "source_ref": "f51b08a65497c70b",
+        "source_created": "2026-12-11T18:32:40.905095+00:00",
+        "source_sha256": "dc02a63459b8ecec042ce70e90a2470424103901cdae97b73cd2ec35e55dddcf",
+        "voice_addresses": 859,
+        "already_covered": 23,
+        "preserved_exact_addresses": 25,
+        "preserved_outside_voice": [
+          "IP-CIDR,24.199.123.28/32,no-resolve",
+          "IP-CIDR,64.23.132.171/32,no-resolve"
+        ],
+        "removed_rules": [
+          "IP-ASN,14061,no-resolve",
+          "IP-ASN,20473,no-resolve"
+        ],
+        "preserved_asn": "IP-ASN,399358,no-resolve"
       },
       "review_note": "AI Studio: two exact Makersuite applet hosts, ai.dev and ai.google.dev suffixes from google-gemini -> google-deepmind. Preserve the previous exact host. Add Kling and eight domestic AI entries (Wenxin, Marvis, MiMo, StepFun and Unisound). China still precedes AI. OpenAI retains oaistatsig.com."
     },
